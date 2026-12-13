@@ -1,0 +1,52 @@
+name: Refresh job feed and deploy site
+
+# Runs daily (08:00 IST), when site/ or the feed config changes on main, and on demand.
+# The scheduled/manual runs refresh site/data/jobs.json, commit it if it changed, then deploy.
+# GitHub Pages must be switched on once: Settings > Pages > Source: "GitHub Actions".
+
+on:
+  schedule:
+    - cron: "30 2 * * *"
+  push:
+    branches: [main]
+    paths: ["site/**", "scripts/**", "curated-jobs.csv", ".github/workflows/site.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Offline tests
+        run: python3 scripts/test_fetch_jobs.py
+      - name: Refresh the job feed
+        if: github.event_name != 'push'
+        run: python3 scripts/fetch_jobs.py
+      - name: Commit the refreshed feed
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/jobs.json
+          git diff --cached --quiet || (git commit -m "Refresh job feed" && git push)
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4

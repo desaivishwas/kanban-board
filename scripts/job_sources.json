@@ -1,0 +1,20 @@
+{
+  "_readme": "Boards the daily refresh reads. 'token' is the company's slug on its applicant-tracking site: boards.greenhouse.io/<token>, jobs.lever.co/<token>, jobs.ashbyhq.com/<token>. Tokens marked verified:false were written from memory and not tested (they could not be tested when this was built). The refresh logs any board that fails, and the page lists it under 'Feed sources and status'. Fix or remove a token and re-run. tier 'dream' = top-choice companies (small score bonus).",
+  "boards": [
+    {"company": "Anthropic",  "ats": "greenhouse", "token": "anthropic",  "tier": "dream", "verified": false},
+    {"company": "GitLab",     "ats": "greenhouse", "token": "gitlab",     "tier": "dream", "verified": false},
+    {"company": "Databricks", "ats": "greenhouse", "token": "databricks", "tier": "target", "verified": false},
+    {"company": "Stripe",     "ats": "greenhouse", "token": "stripe",     "tier": "target", "verified": false},
+    {"company": "Cloudflare", "ats": "greenhouse", "token": "cloudflare", "tier": "target", "verified": false},
+    {"company": "Datadog",    "ats": "greenhouse", "token": "datadog",    "tier": "target", "verified": false},
+    {"company": "MongoDB",    "ats": "greenhouse", "token": "mongodb",    "tier": "target", "verified": false},
+    {"company": "Scale AI",   "ats": "greenhouse", "token": "scaleai",    "tier": "target", "verified": false},
+    {"company": "Palantir",   "ats": "lever",      "token": "palantir",   "tier": "target", "verified": false},
+    {"company": "Mistral AI", "ats": "lever",      "token": "mistral",    "tier": "target", "verified": false},
+    {"company": "OpenAI",     "ats": "ashby",      "token": "openai",     "tier": "target", "verified": false},
+    {"company": "Cohere",     "ats": "ashby",      "token": "cohere",     "tier": "target", "verified": false},
+    {"company": "Notion",     "ats": "ashby",      "token": "notion",     "tier": "target", "verified": false}
+  ],
+  "amazon": {"enabled": true, "queries": ["data engineer", "AI engineer", "machine learning engineer", "forward deployed engineer"], "location": "India", "verified": false},
+  "notes": "Google, Microsoft, Intuit, Visa, Walmart, Amex, JPMorgan and most GCCs use Workday, Oracle or their own sites with no public feed. They are covered by the search links on the page and by the curated list (curated-jobs.csv). Add more boards here as you find them."
+}

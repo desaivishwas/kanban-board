@@ -1,0 +1,236 @@
+#!/usr/bin/env python3
+"""Refresh site/data/jobs.json for the job tracker page.
+
+Reads public job feeds (Greenhouse, Lever, Ashby, Amazon) listed in scripts/job_sources.json,
+keeps Data Engineer / AI Engineer / Forward Deployed Engineer roles, merges them with the
+curated list (curated-jobs.csv) and writes the result. Standard library only.
+
+    python3 scripts/fetch_jobs.py              # live refresh
+    python3 scripts/fetch_jobs.py --no-network # rebuild from the shortlist only (keeps old live jobs)
+"""
+import csv, json, re, sys, urllib.request, urllib.parse, urllib.error
+from datetime import datetime, timezone, timedelta
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "site" / "data" / "jobs.json"
+SOURCES = ROOT / "scripts" / "job_sources.json"
+SHORTLIST = ROOT / "curated-jobs.csv"
+UA = "career-plan-job-feed/1.0 (personal job tracker)"
+KEEP_CLOSED_DAYS = 10
+
+CAT_RULES = [
+    ("fde", re.compile(r"forward[ -]?deployed|\bfde\b|deployed (ai )?engineer", re.I)),
+    ("ai", re.compile(r"\b(ai|ml|llm|llms|genai|nlp|agentic|machine[ -]learning|generative|gen[ -]ai|applied (ai|ml|scientist))\b", re.I)),
+    ("de", re.compile(r"data (platform )?engineer|analytics engineer|data infrastructure|data pipeline|\betl\b|big data|lakehouse|data platform", re.I)),
+]
+ROLE_WORDS = re.compile(r"engineer|developer|scientist|architect|swe\b|sde\b", re.I)
+EXCLUDE = re.compile(r"\b(intern|internship|manager|director|head of|vp|vice president|principal|staff|distinguished|recruit\w*|sales|account|marketing|counsel|legal|support|trainee|apprentice)\b", re.I)
+INDIA = re.compile(r"india|bengaluru|bangalore|hyderabad|pune|mumbai|gurgaon|gurugram|noida|delhi|chennai|kolkata|ahmedabad|kochi", re.I)
+
+
+def classify(title):
+    """Return the category for a job title, or None if it isn't one of his target roles."""
+    if EXCLUDE.search(title or ""):
+        return None
+    for cat, rx in CAT_RULES:
+        if rx.search(title or ""):
+            if cat in ("ai",) and not ROLE_WORDS.search(title):
+                continue
+            return cat
+    return None
+
+
+def region_of(location):
+    loc = location or ""
+    if INDIA.search(loc):
+        return "india"
+    if re.search(r"remote|anywhere|distributed", loc, re.I):
+        return "remote"
+    return "abroad" if loc.strip() else "unknown"
+
+
+def score(job, tier=""):
+    s = 40
+    s += {"ai": 20, "fde": 10, "de": 10}.get(job["category"], 0)
+    s += {"india": 25, "remote": 8, "abroad": 0, "unknown": 0}.get(job["region"], 0)
+    if tier == "dream":
+        s += 10
+    t = job["title"].lower()
+    if re.search(r"\bsenior\b|\bsr\b|\blead\b|\biii\b|\biv\b", t):
+        s -= 8
+    if re.search(r"\bjunior\b|\bjr\b|\bassociate\b|\bi\b|\bii\b|\bearly career\b", t):
+        s += 4
+    return max(0, min(100, s))
+
+
+def http_json(url, timeout=25):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def iso(v):
+    """Best-effort conversion of a feed date (ISO string or epoch millis) to ISO-8601, else ''."""
+    if v in (None, ""):
+        return ""
+    try:
+        if isinstance(v, (int, float)):
+            return datetime.fromtimestamp(v / 1000, timezone.utc).isoformat(timespec="seconds")
+        return str(v)
+    except Exception:
+        return ""
+
+
+# ---- per-ATS parsers: each returns a list of {id,title,location,url,posted}
+def parse_greenhouse(d):
+    return [{"id": str(j["id"]), "title": j.get("title", ""), "location": (j.get("location") or {}).get("name", ""),
+             "url": j.get("absolute_url", ""), "posted": iso(j.get("updated_at"))} for j in d.get("jobs", [])]
+
+
+def parse_lever(d):
+    out = []
+    for j in d if isinstance(d, list) else []:
+        cats = j.get("categories") or {}
+        loc = cats.get("location") or ""
+        if j.get("workplaceType") == "remote" and "remote" not in loc.lower():
+            loc = (loc + " (Remote)").strip()
+        out.append({"id": str(j.get("id")), "title": j.get("text", ""), "location": loc,
+                    "url": j.get("hostedUrl", ""), "posted": iso(j.get("createdAt"))})
+    return out
+
+
+def parse_ashby(d):
+    out = []
+    for j in d.get("jobs", []):
+        loc = j.get("location") or ""
+        if j.get("isRemote") and "remote" not in loc.lower():
+            loc = (loc + " (Remote)").strip()
+        out.append({"id": str(j.get("id")), "title": j.get("title", ""), "location": loc,
+                    "url": j.get("jobUrl", ""), "posted": iso(j.get("publishedAt"))})
+    return out
+
+
+def parse_amazon(d):
+    out = []
+    for j in d.get("jobs", []):
+        path = j.get("job_path", "")
+        out.append({"id": str(j.get("id_icims") or j.get("id") or path), "title": j.get("title", ""),
+                    "location": j.get("normalized_location") or j.get("location", ""),
+                    "url": ("https://www.amazon.jobs" + path) if path.startswith("/") else path, "posted": ""})
+    return out
+
+
+ATS = {
+    "greenhouse": (lambda t: f"https://boards-api.greenhouse.io/v1/boards/{t}/jobs", parse_greenhouse),
+    "lever": (lambda t: f"https://api.lever.co/v0/postings/{t}?mode=json", parse_lever),
+    "ashby": (lambda t: f"https://api.ashbyhq.com/posting-api/job-board/{t}", parse_ashby),
+}
+
+
+def build(raw, company, ats, tier, now):
+    """Filter raw postings to target roles and attach category, region and fit score."""
+    jobs = []
+    for r in raw:
+        cat = classify(r["title"])
+        if not cat:
+            continue
+        j = {"id": f"{ats}:{company}:{r['id']}".lower().replace(" ", "-"), "company": company, "title": r["title"],
+             "location": r["location"], "region": region_of(r["location"]), "category": cat, "url": r["url"],
+             "posted": r["posted"], "source": ats, "curated": False}
+        j["score"] = score(j, tier)
+        jobs.append(j)
+    return jobs
+
+
+def load_shortlist():
+    jobs = []
+    if not SHORTLIST.exists():
+        return jobs
+    with open(SHORTLIST, newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            title = r["Role"]
+            cat = classify(title) or ("ai" if r["Pathway"].startswith("B") else "de")
+            loc = r.get("Location / mode", "")
+            j = {"id": f"shortlist:{r['#']}", "company": r["Company"], "title": title, "location": loc,
+                 "region": region_of(loc) if region_of(loc) != "abroad" else "india", "category": cat,
+                 "url": r.get("Link", ""), "posted": "", "source": "shortlist", "curated": True,
+                 "exp": ("Asks: " + r["Experience asked"]) if r.get("Experience asked") else "",
+                 "note": f"#{r['#']} · {r['Priority']} · {r['Status']}"}
+            j["score"] = score(j, "")
+            jobs.append(j)
+    return jobs
+
+
+def merge(old_jobs, fresh, healthy_companies, now):
+    """Keep first_seen for roles we've seen; mark roles that vanished from a feed that answered as closed."""
+    old = {j["id"]: j for j in old_jobs}
+    out, seen = {}, set()
+    for j in fresh:
+        prev = old.get(j["id"], {})
+        j["first_seen"] = prev.get("first_seen") or now.isoformat(timespec="seconds")
+        j["last_seen"] = now.isoformat(timespec="seconds")
+        seen.add(j["id"])
+        out[j["id"]] = j
+    for jid, j in old.items():
+        if jid in seen or j.get("curated"):
+            continue
+        if j.get("company") in healthy_companies:  # that company's feed answered and the role is gone -> closed
+            j.setdefault("closed_on", now.date().isoformat())
+        closed = j.get("closed_on")
+        if closed and (now.date() - datetime.fromisoformat(closed).date()) > timedelta(days=KEEP_CLOSED_DAYS):
+            continue
+        out[jid] = j
+    return sorted(out.values(), key=lambda j: (-j.get("score", 0), j["company"], j["title"]))
+
+
+def main(argv):
+    now = datetime.now(timezone.utc)
+    cfg = json.loads(SOURCES.read_text(encoding="utf-8"))
+    old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"jobs": []}
+    fresh, status = [], []
+    if "--no-network" not in argv:
+        for b in cfg.get("boards", []):
+            name, ats, tok = b["company"], b["ats"], b["token"]
+            st = {"name": name, "ats": ats, "status": "ok", "count": 0, "error": ""}
+            try:
+                url, parse = ATS[ats]
+                jobs = build(parse(http_json(url(tok))), name, ats, b.get("tier", ""), now)
+                st["count"] = len(jobs)
+                fresh += jobs
+            except urllib.error.HTTPError as e:
+                st.update(status="error", error=f"HTTP {e.code} (check the token)")
+            except Exception as e:  # network, JSON, anything: log and carry on with other boards
+                st.update(status="error", error=f"{type(e).__name__}: {e}"[:160])
+            status.append(st)
+        am = cfg.get("amazon") or {}
+        if am.get("enabled"):
+            st = {"name": "Amazon", "ats": "amazon", "status": "ok", "count": 0, "error": ""}
+            try:
+                got = []
+                for q in am.get("queries", []):
+                    qs = urllib.parse.urlencode({"base_query": q, "loc_query": am.get("location", "India"), "result_limit": 50, "sort": "recent"})
+                    got += build(parse_amazon(http_json("https://www.amazon.jobs/en/search.json?" + qs)), "Amazon", "amazon", "target", now)
+                uniq = {j["id"]: j for j in got}
+                fresh += list(uniq.values())
+                st["count"] = len(uniq)
+            except Exception as e:
+                st.update(status="error", error=f"{type(e).__name__}: {e}"[:160])
+            status.append(st)
+    else:
+        status = old.get("sources", [])
+        fresh = [j for j in old.get("jobs", []) if not j.get("curated") and not j.get("closed_on")]
+    fresh += load_shortlist()
+    healthy = {st["name"] for st in status if st["status"] == "ok"} if "--no-network" not in argv else set()
+    merged = merge(old.get("jobs", []), fresh, healthy, now)
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(json.dumps({"generated_at": now.isoformat(timespec="seconds"), "sources": status, "jobs": merged}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    bad = [s for s in status if s["status"] == "error"]
+    print(f"{len(merged)} roles written; {len(status) - len(bad)} feeds ok, {len(bad)} failed")
+    for s in bad:
+        print(f"  FAILED {s['name']} ({s['ats']}): {s['error']}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

@@ -1,0 +1,23 @@
+# Kanban board and job tracker
+
+Two small static pages, no backend and no accounts:
+
+- **Kanban board** (`site/index.html`): Backlog / This week / Doing / Waiting / Done, with labels, due dates, drag and drop, and a 3-card limit on "Doing". Cards are saved **in your browser only**. Use Export and Import to back up or move devices.
+- **Job tracker** (`site/jobs.html`): Data Engineer, AI Engineer and Forward Deployed Engineer roles, filtered by region, with a fit score and per-role status (Saved / Applied / Skip, also saved in your browser). It has one-click searches on LinkedIn, Naukri, Indeed and Google Jobs for employers that publish no feed.
+
+## How the job feed works
+`scripts/fetch_jobs.py` reads public Greenhouse, Lever, Ashby and Amazon job boards listed in `scripts/job_sources.json`, keeps matching roles, merges them with `curated-jobs.csv`, and writes `site/data/jobs.json`. A GitHub Action (`.github/workflows/site.yml`) runs it daily at 08:00 IST, commits the result and deploys the site to GitHub Pages.
+
+- The company slugs in `job_sources.json` were written from memory and are marked `verified: false`. The first run reports any that fail, and the page lists them under "Feed sources and status". Fix or remove them.
+- To add a company, find its slug in the board URL (`boards.greenhouse.io/<slug>`, `jobs.lever.co/<slug>`, `jobs.ashbyhq.com/<slug>`) and add a line to `job_sources.json`.
+- Employers that use Workday or their own site (most large companies) have no public feed. Add roles to `curated-jobs.csv` by hand.
+
+## Turn it on (once)
+Settings → Pages → Source: **GitHub Actions**. Then run the workflow from the Actions tab.
+
+## Run it locally
+```bash
+python3 scripts/test_fetch_jobs.py     # offline tests
+python3 scripts/fetch_jobs.py          # refresh the feed (needs internet)
+cd site && python3 -m http.server      # open http://localhost:8000
+```

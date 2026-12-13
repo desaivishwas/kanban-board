@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job tracker</title><link rel="stylesheet" href="assets/app.css"></head><body>
+<header><h1>Job tracker</h1><nav><a href="index.html">Kanban</a><a class="on" href="jobs.html">Job tracker</a></nav>
+<div class="bar"><span class="mute st" id="gen"></span><button id="exp">Export my statuses</button></div></header>
+<details open><summary>Search the big boards (opens a pre-filtered search)</summary>
+<p class="mute st">Covers companies that don't publish a job feed. Links open the site's own search, last 24 hours where the site supports it.</p>
+<div class="links" id="links"></div></details>
+<div class="filters" id="filters"></div>
+<table><thead><tr><th data-k="score">Fit</th><th data-k="company">Company</th><th data-k="title">Role</th><th data-k="location">Location</th><th data-k="first_seen">Seen</th><th>Mine</th></tr></thead><tbody id="rows"></tbody></table>
+<details><summary>Feed sources and status</summary><div id="src" class="st"></div></details>
+<p class="note">Fit score = category (AI engineer highest), location (India highest), seniority and company tier. It's a sorting aid, not a verdict. <b>Forward Deployed Engineer</b> roles are customer-facing, so check the day-to-day before applying. Your statuses (Saved / Applied / Skip) are stored in this browser only.</p>
+<script src="assets/jobs.js"></script></body></html>
