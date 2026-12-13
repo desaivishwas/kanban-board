@@ -3,9 +3,9 @@
 var KEY='careerJobStatus.v1';
 var CATS=[['','All roles'],['ai','AI engineer'],['de','Data engineer'],['fde','Forward deployed']];
 var REGIONS=[['','Anywhere'],['india','India'],['remote','Remote'],['abroad','Abroad']];
-var STATUSES=['','Saved','Applied','Skip'];
+var STATUSES=['','Saved','Applied','Skip','Stale'];
 var st={};try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
-var f={cat:'',region:'',q:'',fresh:false,hideSkip:true,closed:false,sort:'score',dir:-1};
+var f={cat:'',region:'',q:'',fresh:false,hideSkip:true,hideStale:true,closed:false,sort:'score',dir:-1};
 var data={jobs:[],sources:[]};
 var $=function(id){return document.getElementById(id)};
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
@@ -29,12 +29,13 @@ function links(){
 function chips(host,list,key){var w=el('span');list.forEach(function(x){var b=el('button','chip'+(f[key]===x[0]?' on':''),x[1]);b.onclick=function(){f[key]=x[0];draw()};w.appendChild(b)});host.appendChild(w)}
 function toggle(host,key,label){var b=el('button','chip'+(f[key]?' on':''),label);b.onclick=function(){f[key]=!f[key];draw()};host.appendChild(b)}
 function filters(){var h=$('filters');h.innerHTML='';chips(h,CATS,'cat');chips(h,REGIONS,'region');
-  toggle(h,'fresh','New in 7 days');toggle(h,'hideSkip','Hide skipped');toggle(h,'closed','Show closed');
+  toggle(h,'fresh','New in 7 days');toggle(h,'hideSkip','Hide skipped');toggle(h,'hideStale','Hide stale (posting gone)');toggle(h,'closed','Show closed');
   var q=el('input');q.type='search';q.placeholder='Search company or role';q.value=f.q;q.oninput=function(){f.q=q.value;rows()};h.appendChild(q)}
 function pass(j){
   if(!f.closed&&j.closed_on)return false;
   if(f.cat&&j.category!==f.cat)return false;if(f.region&&j.region!==f.region)return false;
   if(f.hideSkip&&st[j.id]==='Skip')return false;
+  if(f.hideStale&&st[j.id]==='Stale')return false;
   if(f.fresh&&daysAgo(j.first_seen)>7)return false;
   if(f.q){var s=(j.company+' '+j.title+' '+j.location).toLowerCase();if(s.indexOf(f.q.toLowerCase())<0)return false}return true}
 function rows(){
@@ -43,7 +44,7 @@ function rows(){
     if(f.sort==='first_seen'){x=daysAgo(a.first_seen);y=daysAgo(b.first_seen);return (x-y)*-f.dir}
     if(typeof x==='string')return x.localeCompare(y)*f.dir;return ((x||0)-(y||0))*f.dir});
   list.forEach(function(j){
-    var tr=el('tr',(st[j.id]==='Skip'?'skip ':'')+(st[j.id]==='Applied'?'applied':''));
+    var tr=el('tr',(st[j.id]==='Skip'||st[j.id]==='Stale'?'skip ':'')+(st[j.id]==='Applied'?'applied':''));
     tr.appendChild(el('td','score',j.score!=null?j.score:'–'));
     var c=el('td');c.appendChild(el('div','',j.company));if(j.curated)c.appendChild(el('div','mute st','from shortlist'));tr.appendChild(c);
     var r=el('td'),u=safeUrl(j.url),t;if(u){t=el('a','',j.title);t.href=u;t.target='_blank';t.rel='noopener noreferrer'}else t=el('span','',j.title);
