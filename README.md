@@ -2,8 +2,11 @@
 
 Two small static pages, no backend and no accounts:
 
-- **Kanban board** (`site/index.html`): Backlog / This week / Doing / Waiting / Done, with labels, due dates, drag and drop, and a 3-card limit on "Doing". Cards are saved **in your browser only**. Use Export and Import to back up or move devices.
+- **Kanban board** (`site/index.html`): Backlog / This week / Doing / Waiting / Done, with labels, due dates, drag and drop, and a 3-card limit on "Doing". Cards are saved **in your browser** (and copied to your own Google Sheet only if you turn on Sheet sync). Use Export and Import to back up or move devices.
 - **Job tracker** (`site/jobs.html`): Data Engineer, AI Engineer and Forward Deployed Engineer roles, filtered by region, with a fit score and per-role status (Saved / Applied / Skip, also saved in your browser). It has one-click searches on LinkedIn, Naukri, Indeed and Google Jobs for employers that publish no feed.
+
+## Optional: copy to a Google Sheet
+`site/assets/sync.js` can send a snapshot of the board and your job statuses to a Google Sheet through your own Apps Script web app. It is **off until you paste your own web app URL and token** into the page's "Sheet sync" box (kept in your browser only). The script itself and its setup steps are not in this repo.
 
 ## How the job feed works
 `scripts/fetch_jobs.py` reads public Greenhouse, Lever, Ashby and Amazon job boards listed in `scripts/job_sources.json`, keeps matching roles, merges them with `curated-jobs.csv`, and writes `site/data/jobs.json`. A GitHub Action (`.github/workflows/site.yml`) runs it daily at 08:00 IST, commits the result and deploys the site to GitHub Pages.

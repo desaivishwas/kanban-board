@@ -27,7 +27,8 @@ function seed(){return {v:1,cards:SEED.map(function(s,i){return {id:uid(),col:s[
 var state;
 try{state=JSON.parse(localStorage.getItem(KEY));}catch(e){}
 if(!state||!Array.isArray(state.cards))state=seed();
-function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}if(window.Sync)Sync.changed('kanban')}
+if(window.Sync)Sync.register('kanban',function(){return {cards:state.cards.map(function(c){return {id:c.id,col:c.col,title:c.title,label:c.label,due:c.due,star:!!c.star,notes:c.notes||''}})}});
 var $=function(id){return document.getElementById(id)};
 var board=$('board'),dlg=$('dlg'),editing=null,dragId=null;
 function opt(sel,vals,txt){sel.innerHTML='';vals.forEach(function(v,i){var o=document.createElement('option');o.value=v;o.textContent=txt?txt[i]:v;sel.appendChild(o)})}
@@ -86,4 +87,5 @@ $('file').onchange=function(){var f=this.files[0];if(!f)return;var r=new FileRea
   if(confirm('Replace the current board with this file?')){state=s;save();render()}}catch(e){alert('That file is not a board export.')}};r.readAsText(f);this.value=''};
 $('rst').onclick=function(){if(confirm('Reset to the starter cards? Your current board will be lost (export first).')){state=seed();save();render()}};
 render();
+if(window.Sync)Sync.mount(document.querySelector('.bar'));
 })();
