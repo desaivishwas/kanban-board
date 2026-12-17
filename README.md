@@ -9,7 +9,7 @@ Two small static pages, no backend and no accounts:
 `site/assets/sync.js` can send a snapshot of the board and your job statuses to a Google Sheet through your own Apps Script web app. It is **off until you paste your own web app URL and token** into the page's "Sheet sync" box (kept in your browser only). The script itself and its setup steps are not in this repo.
 
 ## How the job feed works
-`scripts/fetch_jobs.py` reads public Greenhouse, Lever, Ashby and Amazon job boards listed in `scripts/job_sources.json`, keeps matching roles, merges them with `curated-jobs.csv`, and writes `site/data/jobs.json`. A GitHub Action (`.github/workflows/site.yml`) runs it daily at 08:00 IST, commits the result and deploys the site to GitHub Pages.
+`scripts/fetch_jobs.py` reads public Greenhouse, Lever, Ashby and Amazon job boards listed in `scripts/job_sources.json`, keeps matching roles, merges them with `curated-jobs.csv`, and writes `site/data/jobs.json`. A GitHub Action (`.github/workflows/site.yml`) runs it twice a day (02:00 and 08:00 IST; GitHub often starts scheduled runs hours late), commits the result and deploys the site to GitHub Pages.
 
 - The company slugs in `job_sources.json` were written from memory and are marked `verified: false`. The first run reports any that fail, and the page lists them under "Feed sources and status". Fix or remove them.
 - To add a company, find its slug in the board URL (`boards.greenhouse.io/<slug>`, `jobs.lever.co/<slug>`, `jobs.ashbyhq.com/<slug>`) and add a line to `job_sources.json`.
