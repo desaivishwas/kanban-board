@@ -1,12 +1,23 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Job tracker</title><link rel="stylesheet" href="assets/app.css"></head><body>
-<header><h1>Job tracker</h1><nav><a href="index.html">Kanban</a><a class="on" href="jobs.html">Job tracker</a></nav>
-<div class="bar"><span class="mute st" id="gen"></span><button id="exp">Export my statuses</button></div></header>
-<details open><summary>Search the big boards (opens a pre-filtered search)</summary>
-<p class="mute st">Covers companies that don't publish a job feed. Links open the site's own search, last 24 hours where the site supports it.</p>
-<div class="links" id="links"></div></details>
-<div class="filters" id="filters"></div>
-<table><thead><tr><th data-k="score">Fit</th><th data-k="company">Company</th><th data-k="title">Role</th><th data-k="location">Location</th><th data-k="first_seen">Seen</th><th>Mine</th></tr></thead><tbody id="rows"></tbody></table>
+<title>Job tracker</title><script src="assets/theme.js"></script><link rel="stylesheet" href="assets/app.css"></head><body>
+<a class="skip-link" href="#tbl">Skip to the roles</a>
+<header class="top"><div class="brand"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="17" y="4" width="4" height="13" rx="1.5"/></svg></span>Career board</div>
+<nav class="tabs" aria-label="Pages"><a href="index.html">Kanban</a><a class="on" href="jobs.html" aria-current="page">Job tracker</a></nav>
+<div class="bar"></div></header>
+<div class="page-head"><div><h2>Job tracker</h2><p id="gen">Loading the feed…</p></div>
+<div class="stats" id="stats" aria-live="polite"></div></div>
+<div class="filters" id="filters" role="group" aria-label="Filters"></div>
+<div class="count-line" id="count" aria-live="polite"></div>
+<div class="tablewrap" id="tbl" tabindex="-1"><table><thead><tr>
+<th data-k="score"><button type="button">Fit<span class="arr" aria-hidden="true"></span></button></th>
+<th data-k="company"><button type="button">Company<span class="arr" aria-hidden="true"></span></button></th>
+<th data-k="title"><button type="button">Role<span class="arr" aria-hidden="true"></span></button></th>
+<th data-k="location"><button type="button">Location<span class="arr" aria-hidden="true"></span></button></th>
+<th data-k="first_seen"><button type="button">Seen<span class="arr" aria-hidden="true"></span></button></th>
+<th class="plain">Status</th></tr></thead><tbody id="rows"></tbody></table></div>
+<details><summary>Search the big boards</summary>
+<p class="mute st">For companies that don't publish a job feed. Each link opens the site's own search, limited to the last 24 hours where the site supports it.</p>
+<div id="links"></div></details>
 <details><summary>Feed sources and status</summary><div id="src" class="st"></div></details>
-<p class="note">Fit score = category (AI engineer highest), location (India highest), seniority and company tier. It's a sorting aid, not a verdict. <b>Forward Deployed Engineer</b> roles are customer-facing, so check the day-to-day before applying. Your statuses (Saved / Applied / Skip / Stale) are stored in this browser; with <b>Sheet sync</b> on they are also copied to your own Google Sheet. Mark a role <b>Stale</b> when the posting has gone or the link is dead; it is hidden by default (untick "Hide stale" to see it again).</p>
+<p class="note">Fit score = category (AI engineer highest), location (India highest), seniority and company tier. It's a sorting aid, not a verdict. <b>Forward Deployed Engineer</b> roles are customer-facing, so check the day-to-day before applying. Your statuses (Saved / Applied / Skip / Stale) are stored in this browser; with <b>Sheet sync</b> on they are also copied to your own Google Sheet. Mark a role <b>Stale</b> when the posting has gone or the link is dead; it is hidden by default.</p>
 <script src="assets/sync.js"></script><script src="assets/jobs.js"></script></body></html>

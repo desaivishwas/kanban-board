@@ -20,19 +20,22 @@ function links(){
   var box=$('links');
   [['ai','AI engineer'],['de','Data engineer'],['fde','Forward deployed engineer']].forEach(function(c){
     var term=SEARCH_TERMS[c[0]][0],q=encodeURIComponent(term),qp=term.replace(/ /g,'+');
+    var g=el('div','linkgroup');g.appendChild(el('h4','',c[1]));var w=el('div','links');
     [['LinkedIn, India','https://www.linkedin.com/jobs/search/?keywords='+q+'&location=India&f_TPR=r86400&sortBy=DD'],
      ['LinkedIn, remote','https://www.linkedin.com/jobs/search/?keywords='+q+'&f_WT=2&f_TPR=r86400&sortBy=DD'],
      ['Naukri','https://www.naukri.com/'+term.toLowerCase().replace(/ /g,'-')+'-jobs-in-bengaluru?jobAge=1'],
      ['Indeed India','https://in.indeed.com/jobs?q='+qp+'&l=India&fromage=1&sort=date'],
      ['Google Jobs','https://www.google.com/search?q='+qp+'+jobs+india&ibp=htl;jobs']].forEach(function(l){
-      var a=el('a','',c[1]+' · '+l[0]);a.href=l[1];a.target='_blank';a.rel='noopener noreferrer';box.appendChild(a)})});
-  var g=el('a','','GCC job board (iworkatgcc.com)');g.href='https://iworkatgcc.com';g.target='_blank';g.rel='noopener noreferrer';box.appendChild(g)}
+      var a=el('a','',l[0]);a.href=l[1];a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label',c[1]+' on '+l[0]+' (opens in a new tab)');w.appendChild(a)});
+    g.appendChild(w);box.appendChild(g)});
+  var g=el('div','linkgroup');g.appendChild(el('h4','','Other'));var w=el('div','links');var a=el('a','','GCC job board (iworkatgcc.com)');a.href='https://iworkatgcc.com';a.target='_blank';a.rel='noopener noreferrer';w.appendChild(a);g.appendChild(w);box.appendChild(g)}
 // ---- filters
-function chips(host,list,key){var w=el('span');list.forEach(function(x){var b=el('button','chip'+(f[key]===x[0]?' on':''),x[1]);b.onclick=function(){f[key]=x[0];draw()};w.appendChild(b)});host.appendChild(w)}
-function toggle(host,key,label){var b=el('button','chip'+(f[key]?' on':''),label);b.onclick=function(){f[key]=!f[key];draw()};host.appendChild(b)}
-function filters(){var h=$('filters');h.innerHTML='';chips(h,CATS,'cat');chips(h,REGIONS,'region');
-  toggle(h,'fresh','New in 7 days');toggle(h,'hideSkip','Hide skipped');toggle(h,'hideStale','Hide stale (posting gone)');toggle(h,'closed','Show closed');
-  var q=el('input');q.type='search';q.placeholder='Search company or role';q.value=f.q;q.oninput=function(){f.q=q.value;rows()};h.appendChild(q)}
+function chips(host,list,key,label){var w=el('span','seg');w.setAttribute('role','group');w.setAttribute('aria-label',label);list.forEach(function(x){var b=el('button',f[key]===x[0]?'on':'',x[1]);b.type='button';b.setAttribute('aria-pressed',f[key]===x[0]);b.onclick=function(){f[key]=x[0];draw()};w.appendChild(b)});host.appendChild(w)}
+function toggle(host,key,label){var b=el('button','chip'+(f[key]?' on':''),label);b.type='button';b.setAttribute('aria-pressed',!!f[key]);b.onclick=function(){f[key]=!f[key];draw()};host.appendChild(b)}
+function filters(){var h=$('filters');h.innerHTML='';chips(h,CATS,'cat','Role type');chips(h,REGIONS,'region','Region');
+  toggle(h,'fresh','New in 7 days');toggle(h,'hideSkip','Hide skipped');toggle(h,'hideStale','Hide stale');toggle(h,'closed','Show closed');
+  var q=el('input');q.type='search';q.placeholder='Search company or role';q.setAttribute('aria-label','Search company or role');q.value=f.q;q.oninput=function(){f.q=q.value;rows()};h.appendChild(q);
+  if(f.q&&document.activeElement===document.body)q.focus()}
 function pass(j){
   if(!f.closed&&j.closed_on)return false;
   if(f.cat&&j.category!==f.cat)return false;if(f.region&&j.region!==f.region)return false;
@@ -41,33 +44,39 @@ function pass(j){
   if(f.fresh&&daysAgo(j.first_seen)>7)return false;
   if(f.q){var s=(j.company+' '+j.title+' '+j.location).toLowerCase();if(s.indexOf(f.q.toLowerCase())<0)return false}return true}
 function rows(){
-  var body=$('rows');body.innerHTML='';
+  var body=$('rows');body.innerHTML='';sortHdr();
   var list=data.jobs.filter(pass).sort(function(a,b){var x=a[f.sort],y=b[f.sort];
     if(f.sort==='first_seen'){x=daysAgo(a.first_seen);y=daysAgo(b.first_seen);return (x-y)*-f.dir}
     if(typeof x==='string')return x.localeCompare(y)*f.dir;return ((x||0)-(y||0))*f.dir});
   list.forEach(function(j){
     var tr=el('tr',(st[j.id]==='Skip'||st[j.id]==='Stale'?'skip ':'')+(st[j.id]==='Applied'?'applied':''));
-    tr.appendChild(el('td','score',j.score!=null?j.score:'–'));
-    var c=el('td');c.appendChild(el('div','',j.company));if(j.curated)c.appendChild(el('div','mute st','from shortlist'));tr.appendChild(c);
+    var sc=el('td','score'),pl=el('span','pill'+(j.score>=75?' hi':j.score>=60?' mid':''),j.score!=null?j.score:'–');pl.title='Fit score';sc.appendChild(pl);tr.appendChild(sc);
+    var c=el('td','co');c.appendChild(el('div','',j.company));if(j.curated)c.appendChild(el('div','mute st','from shortlist'));tr.appendChild(c);
     var r=el('td'),u=safeUrl(j.url),t;if(u){t=el('a','',j.title);t.href=u;t.target='_blank';t.rel='noopener noreferrer'}else t=el('span','',j.title);
     r.appendChild(t);var cat={ai:'AI',de:'Data',fde:'FDE'}[j.category]||'';
     if(cat){r.appendChild(document.createTextNode(' '));r.appendChild(el('span','badge b-'+j.category,cat))}
     if(j.exp){r.appendChild(el('div','mute st',j.exp))}if(j.note){r.appendChild(el('div','mute st',j.note))}tr.appendChild(r);
-    tr.appendChild(el('td','',j.location||'–'));
-    var d=daysAgo(j.first_seen);tr.appendChild(el('td','st',(j.closed_on?'closed ':'')+(d>9000?'–':d<1?'today':Math.floor(d)+'d ago')));
-    var m=el('td'),s=el('select','st');STATUSES.forEach(function(x){var o=el('option','',x||'–');o.value=x;s.appendChild(o)});s.value=st[j.id]||'';
+    tr.appendChild(el('td','where',j.location||'–'));
+    var d=daysAgo(j.first_seen);tr.appendChild(el('td','st mute',(j.closed_on?'closed ':'')+(d>9000?'–':d<1?'today':Math.floor(d)+'d ago')));
+    var m=el('td','status'),s=el('select','stsel');s.setAttribute('aria-label','Status for '+j.company+', '+j.title);STATUSES.forEach(function(x){var o=el('option','',x||'–');o.value=x;s.appendChild(o)});s.value=st[j.id]||'';s.dataset.v=s.value;
     s.onchange=function(){if(s.value)st[j.id]=s.value;else delete st[j.id];save();rows()};m.appendChild(s);tr.appendChild(m);
     body.appendChild(tr)});
-  if(!list.length){var tr=el('tr'),td=el('td','mute','No roles match. The live feed fills in after the first scheduled refresh.');td.colSpan=6;tr.appendChild(td);body.appendChild(tr)}}
+  if(!list.length){var tr=el('tr','empty-row'),td=el('td','','No roles match these filters. Try "Anywhere", or untick Hide skipped / Hide stale.');td.colSpan=6;tr.appendChild(td);body.appendChild(tr)}
+  $('count').textContent=list.length+' of '+data.jobs.length+' roles shown';
+  var all=data.jobs,by=function(x){return all.filter(function(j){return st[j.id]===x}).length},
+   fresh=all.filter(function(j){return !j.closed_on&&daysAgo(j.first_seen)<=7}).length,h=$('stats');h.innerHTML='';
+  [['In feed',all.filter(function(j){return !j.closed_on}).length,''],['India',all.filter(function(j){return !j.closed_on&&j.region==='india'}).length,''],['Saved',by('Saved'),''],['Applied',by('Applied'),by('Applied')?'ok':'']].forEach(function(x){var d=el('div','stat '+x[2]);d.appendChild(el('b','',x[1]));d.appendChild(el('span','',x[0]));h.appendChild(d)})}
+function sortHdr(){document.querySelectorAll('th[data-k]').forEach(function(th){var on=th.dataset.k===f.sort;if(on)th.setAttribute('aria-sort',f.dir>0?'ascending':'descending');else th.removeAttribute('aria-sort');th.querySelector('.arr').textContent=on?(f.dir>0?'▲':'▼'):''})}
 function sources(){var h=$('src');h.innerHTML='';
   if(!data.sources.length){h.textContent='No live sources have run yet.';return}
   data.sources.forEach(function(s){var d=el('div',s.status==='ok'?'':(s.status==='error'?'err':'mute'),s.name+' ('+s.ats+'): '+s.status+(s.status==='ok'?', '+s.count+' roles kept':'')+(s.error?' - '+s.error:''));h.appendChild(d)})}
 function draw(){filters();rows()}
-document.querySelectorAll('th[data-k]').forEach(function(th){th.onclick=function(){var k=th.dataset.k;if(f.sort===k)f.dir=-f.dir;else{f.sort=k;f.dir=(k==='company'||k==='title'||k==='location')?1:-1}rows()}});
+document.querySelectorAll('th[data-k]').forEach(function(th){th.querySelector('button').onclick=function(){var k=th.dataset.k;if(f.sort===k)f.dir=-f.dir;else{f.sort=k;f.dir=(k==='company'||k==='title'||k==='location')?1:-1}rows()}});
+var exp=el('button','ghost','Export statuses');exp.type='button';exp.id='exp';exp.title='Download your statuses as a backup';document.querySelector('.bar').appendChild(exp);
 $('exp').onclick=function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(st,null,2)],{type:'application/json'}));a.download='job-statuses.json';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},500)};
 links();
-if(window.Sync)Sync.mount(document.querySelector('.bar'));
+if(window.Sync)Sync.mount(document.querySelector('.bar'));if(window.Theme)Theme.mount(document.querySelector('.bar'));
 fetch('data/jobs.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){data=j;
-  $('gen').textContent=j.generated_at?'Feed updated '+j.generated_at.slice(0,16).replace('T',' ')+' UTC':'';draw();sources()})
+  $('gen').textContent=j.generated_at?'Feed updated '+j.generated_at.slice(0,16).replace('T',' ')+' UTC. Fit score is a sorting aid, not a verdict.':'';draw();sources()})
  .catch(function(e){$('gen').textContent='Could not load data/jobs.json ('+e.message+'). If you opened the file directly, serve the folder (python3 -m http.server).';draw()});
 })();
