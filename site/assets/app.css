@@ -70,13 +70,15 @@ input[type=search]{padding-left:2.1rem;background-repeat:no-repeat;background-po
 .tools{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;padding:.25rem 1.25rem .75rem;max-width:1600px;margin:0 auto}
 .tools .grow{flex:1}
 .board{display:grid;grid-template-columns:repeat(5,minmax(240px,1fr));gap:.9rem;padding:.25rem 1.25rem 2.5rem;overflow-x:auto;align-items:start;scroll-snap-type:x proximity}
-.col{background:var(--surface-2);border:1px solid var(--line);border-radius:var(--r);padding:.6rem;min-height:160px;scroll-snap-align:start;transition:background var(--t),border-color var(--t)}
+.col{border:1px solid var(--line);border-radius:var(--r);padding:.6rem;min-height:160px;scroll-snap-align:start;transition:background var(--t),border-color var(--t)}
 .col.over{border-color:var(--acc);background:var(--acc-soft)}
-.col h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:.1rem .25rem .6rem;display:flex;align-items:center;gap:.5rem;font-weight:600}
-.col h3::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--dot,var(--line-2))}
-.col[data-col=backlog]{--dot:#94a0b8}.col[data-col=week]{--dot:#4f6df0}.col[data-col=doing]{--dot:#e8a23b}.col[data-col=waiting]{--dot:#a86be0}.col[data-col=done]{--dot:#2fae7b}
-.col h3 .count{margin-left:auto;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:0 .5rem;font-size:.75rem;color:var(--mute);letter-spacing:0}
-.col h3 .count.warn{color:var(--warn);background:var(--warn-soft);border-color:transparent;font-weight:600}
+.col h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink);margin:.1rem 0 .7rem;display:flex;align-items:center;gap:.6rem;font-weight:700;padding:.45rem .6rem;border-radius:9px;background:color-mix(in srgb,var(--sig) 16%,var(--surface));border:1px solid color-mix(in srgb,var(--sig) 45%,transparent)}
+.col h3::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--sig);box-shadow:0 0 0 3px color-mix(in srgb,var(--sig) 28%,transparent);flex:none}
+/* traffic-light scale: red = not started, through orange and amber, to green = done */
+.col[data-col=backlog]{--sig:#e5484d}.col[data-col=week]{--sig:#f0813a}.col[data-col=doing]{--sig:#e9b100}.col[data-col=waiting]{--sig:#8fbf2a}.col[data-col=done]{--sig:#2fae5f}
+.col{border-top:3px solid var(--sig);background:color-mix(in srgb,var(--sig) 5%,var(--surface-2))}
+.col h3 .count{margin-left:auto;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:0 .6rem;min-width:2rem;text-align:center;font-size:.78rem;color:var(--ink);letter-spacing:0;white-space:nowrap;flex:none}
+.col h3 .count.warn{color:var(--bad);background:var(--bad-soft);border-color:transparent;font-weight:700}
 .cards{display:flex;flex-direction:column;gap:.5rem}
 .card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:.65rem .75rem;cursor:grab;box-shadow:var(--shadow);transition:border-color var(--t),box-shadow var(--t),transform var(--t)}
 .card:hover{border-color:var(--line-2);box-shadow:0 4px 14px rgba(20,26,42,.1);transform:translateY(-1px)}
@@ -175,3 +177,13 @@ details>*:not(summary){margin-bottom:.75rem}
  details{margin-left:.75rem;margin-right:.75rem}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.card:hover{transform:none}}
+
+/* ---------- pager and row numbers ---------- */
+.pager{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;justify-content:space-between;padding:0 1.25rem .75rem;max-width:1600px;margin:0 auto}
+.pager .pn{display:flex;flex-wrap:wrap;gap:.25rem;align-items:center}
+.pager button{min-width:36px;padding:0 .6rem}
+.pager button.on{background:var(--acc);border-color:var(--acc);color:var(--acc-ink);font-weight:700}
+.pager .gap{color:var(--mute);padding:0 .2rem}
+td.no,th.no{width:3.2rem;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+th.no{padding:.6rem .8rem;font-weight:600}
+@media (max-width:760px){.pager{padding:0 .75rem .75rem}td.no{grid-column:1/-1;font-size:.72rem}td.no::before{content:"#"}td.score{grid-row:auto}}
