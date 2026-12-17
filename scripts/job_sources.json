@@ -10,7 +10,7 @@
     {"company": "MongoDB",    "ats": "greenhouse", "token": "mongodb",    "tier": "target", "verified": false},
     {"company": "Scale AI",   "ats": "greenhouse", "token": "scaleai",    "tier": "target", "verified": false},
     {"company": "Palantir",   "ats": "lever",      "token": "palantir",   "tier": "target", "verified": false},
-    {"company": "Mistral AI", "ats": "lever",      "token": "mistral",    "tier": "target", "verified": false},
+    {"company": "Mistral AI", "ats": "ashby",      "token": "mistral",    "tier": "target", "verified": false},
     {"company": "OpenAI",     "ats": "ashby",      "token": "openai",     "tier": "target", "verified": false},
     {"company": "Cohere",     "ats": "ashby",      "token": "cohere",     "tier": "target", "verified": false},
     {"company": "Notion",     "ats": "ashby",      "token": "notion",     "tier": "target", "verified": false}
