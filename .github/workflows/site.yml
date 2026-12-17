@@ -50,5 +50,8 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+      - name: Wait for the artifact to be listed
+        # deploy-pages looks the artifact up straight after upload and sometimes finds none (GitHub-side lag).
+        run: sleep 25
       - id: deploy
         uses: actions/deploy-pages@v4
