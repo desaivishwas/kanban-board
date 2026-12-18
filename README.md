@@ -5,6 +5,8 @@ Two small static pages, no backend and no accounts:
 - **Kanban board** (`site/index.html`): Backlog / This week / Doing / Waiting / Done, with labels, due dates, drag and drop, and a 3-card limit on "Doing". Cards are saved **in your browser** (and copied to your own Google Sheet only if you turn on Sheet sync). Use Export and Import to back up or move devices.
 - **Job tracker** (`site/jobs.html`): Data Engineer, AI Engineer and Forward Deployed Engineer roles, filtered by region, with a fit score and per-role status (Saved / Applied / Skip, also saved in your browser). It has one-click searches on LinkedIn, Naukri, Indeed and Google Jobs for employers that publish no feed.
 
+- **LeetCode** (`site/leetcode.html`): the NeetCode 150 list (`site/data/neetcode150.json`, from [neetcode-gh/leetcode](https://github.com/neetcode-gh/leetcode), MIT) with a core list, this week's topic and target, a timer, a practice log, a re-solve queue and a readiness card. The log is saved in your browser; Export and Import back it up, and Sheet sync copies it to a `LeetCode` tab.
+
 ## Optional: copy to a Google Sheet
 `site/assets/sync.js` can send a snapshot of the board and your job statuses to a Google Sheet through your own Apps Script web app. It is **off until you paste your own web app URL and token** into the page's "Sheet sync" box (kept in your browser only). The script itself and its setup steps are not in this repo.
 
