@@ -64,19 +64,26 @@ function hygiene(resume){
   var secs={Experience:/\b(experience|employment|work history)\b/.test(low),Education:/\beducation\b/.test(low),Skills:/\bskills\b|technical skills|tech stack/.test(low),Projects:/\bprojects?\b/.test(low)};
   return {wordCount:w.length,bullets:body.length,withNumbers:withNum,weak:weak.slice(0,4),long:long.slice(0,3),sections:secs};
 }
-function analyse(jd,resume){
-  var J=norm(jd),R=norm(resume),secs=sections(jd),by={req:'',resp:'',nice:''};
+// Terms the posting asks for, with a weight each (requirement 3, role 2, nice-to-have 1, plus a little for repeats).
+function jdTerms(jd){
+  var J=norm(jd),secs=sections(jd),by={req:'',resp:'',nice:''};
   secs.forEach(function(s){by[s[0]]+=' '+s[1]});
-  var NJ={req:norm(by.req),resp:norm(by.resp),nice:norm(by.nice)};
-  var items=[],totalW=0,gotW=0;
+  var NJ={req:norm(by.req),resp:norm(by.resp),nice:norm(by.nice)},out=[];
   LEX.forEach(function(e){
     var name=e[0],c=count(J,name);if(!c)return;
     var lvl='req';if(!count(NJ.req,name)){if(count(NJ.resp,name))lvl='resp';else if(count(NJ.nice,name))lvl='nice'}
-    var w=({req:3,resp:2,nice:1})[lvl]+Math.min(c-1,2)*.5;
-    var inR=count(R,name)>0,partial=false,near='';
-    if(!inR){LEX.forEach(function(o){if(!partial&&o[0]!==name&&o[1]===e[1]&&count(R,o[0])>0){partial=true;near=o[0]}})}
-    totalW+=w;gotW+=inR?w:(partial?w*.5:0);
-    items.push({term:name,level:lvl,count:c,status:inR?'match':(partial?'partial':'missing'),near:near});
+    out.push({name:name,family:e[1],level:lvl,count:c,w:({req:3,resp:2,nice:1})[lvl]+Math.min(c-1,2)*.5});
+  });
+  return out;
+}
+function termsIn(text){var T=norm(text),o=[];LEX.forEach(function(e){if(count(T,e[0]))o.push(e[0])});return o}
+function analyse(jd,resume){
+  var R=norm(resume),terms=jdTerms(jd),items=[],totalW=0,gotW=0;
+  terms.forEach(function(t){
+    var inR=count(R,t.name)>0,partial=false,near='';
+    if(!inR){LEX.forEach(function(o){if(!partial&&o[0]!==t.name&&o[1]===t.family&&count(R,o[0])>0){partial=true;near=o[0]}})}
+    totalW+=t.w;gotW+=inR?t.w:(partial?t.w*.5:0);
+    items.push({term:t.name,family:t.family,level:t.level,count:t.count,status:inR?'match':(partial?'partial':'missing'),near:near});
   });
   var score=totalW?Math.round(100*gotW/totalW):null;
   var rWords={};words(resume).forEach(function(x){rWords[x]=1});
@@ -106,6 +113,6 @@ function report(r){
   ['missing','partial','match'].forEach(function(s){var a=r.items.filter(function(i){return i.status===s});if(a.length)L.push((s==='match'?'Matched':s==='partial'?'Partial':'Missing')+': '+a.map(function(i){return i.term+(i.level==='nice'?' (nice to have)':'')}).join(', '))});
   L.push('','To improve:');tips(r).forEach(function(x,i){L.push((i+1)+'. '+x)});return L.join('\n');
 }
-var api={analyse:analyse,tips:tips,report:report,LEX:LEX};
+var api={analyse:analyse,tips:tips,report:report,LEX:LEX,jdTerms:jdTerms,termsIn:termsIn};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.ResumeCheck=api;
 })(typeof window!=='undefined'?window:this);

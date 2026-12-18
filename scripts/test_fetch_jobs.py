@@ -39,6 +39,18 @@ class T(unittest.TestCase):
         self.assertEqual(ab[0]["url"], "https://a/z")
         am = F.parse_amazon({"jobs": [{"id_icims": "9", "title": "Data Engineer", "normalized_location": "Hyderabad, IND", "job_path": "/en/jobs/9/x"}]})
         self.assertEqual(am[0]["url"], "https://www.amazon.jobs/en/jobs/9/x")
+    def test_descriptions(self):
+        self.assertEqual(F.html_to_text("&lt;p&gt;Build &lt;b&gt;LLM&lt;/b&gt; apps&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Python&lt;/li&gt;&lt;/ul&gt;"), "Build LLM apps\n- Python")
+        gh = F.parse_greenhouse({"jobs": [{"id": 1, "title": "AI Engineer", "location": {"name": "Pune"}, "absolute_url": "u", "content": "&lt;p&gt;Use RAG&lt;/p&gt;"}]})
+        self.assertEqual(gh[0]["desc"], "Use RAG")
+        lv = F.parse_lever([{"id": "a", "text": "AI Engineer", "hostedUrl": "u", "descriptionPlain": "About", "lists": [{"text": "Requirements", "content": "&lt;li&gt;SQL&lt;/li&gt;"}], "categories": {}}])
+        self.assertIn("Requirements", lv[0]["desc"]); self.assertIn("- SQL", lv[0]["desc"])
+        ab = F.parse_ashby({"jobs": [{"id": "z", "title": "AI Engineer", "location": "Pune", "descriptionPlain": "Plain text"}]})
+        self.assertEqual(ab[0]["desc"], "Plain text")
+        am = F.parse_amazon({"jobs": [{"id_icims": "9", "title": "x", "description": "Do things&lt;br/&gt;more", "basic_qualifications": "3 yrs", "job_path": "/p"}]})
+        self.assertIn("Basic qualifications:\n3 yrs", am[0]["desc"])
+        jobs = F.build([{"id": "1", "title": "AI Engineer", "location": "Pune", "url": "u", "posted": "", "desc": "x" * 9000}], "Acme", "greenhouse", "", NOW)
+        self.assertEqual(len(jobs[0]["_desc"]), F.JD_MAX)
     def test_build_filters_and_scores(self):
         raw = [{"id": "1", "title": "AI Engineer", "location": "Bengaluru", "url": "u", "posted": ""},
                {"id": "2", "title": "Office Manager", "location": "Bengaluru", "url": "u", "posted": ""},

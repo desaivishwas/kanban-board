@@ -8,13 +8,15 @@ curated list (curated-jobs.csv) and writes the result. Standard library only.
     python3 scripts/fetch_jobs.py              # live refresh
     python3 scripts/fetch_jobs.py --no-network # rebuild from the shortlist only (keeps old live jobs)
 """
-import csv, json, re, sys, urllib.request, urllib.parse, urllib.error
+import csv, html as _html, json, re, sys, urllib.request, urllib.parse, urllib.error
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site" / "data" / "jobs.json"
+JDS_OUT = ROOT / "site" / "data" / "jds.json"
 SOURCES = ROOT / "scripts" / "job_sources.json"
+JD_MAX = 7000
 SHORTLIST = ROOT / "curated-jobs.csv"
 UA = "career-plan-job-feed/1.0 (personal job tracker)"
 KEEP_CLOSED_DAYS = 10
@@ -91,10 +93,30 @@ def iso(v):
         return ""
 
 
+def html_to_text(v):
+    """Turn a feed's description (HTML, possibly escaped) into plain text with line breaks."""
+    t = _html.unescape(str(v or ""))
+    t = re.sub(r"(?i)<\s*(br|/p|/div|/li|/h\d|/ul|/ol|/tr)\s*/?>", "\n", t)
+    t = re.sub(r"(?i)<\s*li[^>]*>", "- ", t)
+    t = re.sub(r"<[^>]+>", " ", t)
+    t = _html.unescape(t).replace("\xa0", " ")
+    t = re.sub(r"[ \t]+", " ", t)
+    t = re.sub(r"\s*\n\s*", "\n", t)
+    return t.strip()
+
+
 # ---- per-ATS parsers: each returns a list of {id,title,location,url,posted}
 def parse_greenhouse(d):
     return [{"id": str(j["id"]), "title": j.get("title", ""), "location": (j.get("location") or {}).get("name", ""),
-             "url": j.get("absolute_url", ""), "posted": iso(j.get("updated_at"))} for j in d.get("jobs", [])]
+             "url": j.get("absolute_url", ""), "posted": iso(j.get("updated_at")), "desc": html_to_text(j.get("content"))} for j in d.get("jobs", [])]
+
+
+def lever_desc(j):
+    parts = [j.get("descriptionPlain") or html_to_text(j.get("description"))]
+    for L in j.get("lists") or []:
+        parts.append((L.get("text") or "") + "\n" + html_to_text(L.get("content")))
+    parts.append(j.get("additionalPlain") or html_to_text(j.get("additional")))
+    return "\n".join(p for p in parts if p).strip()
 
 
 def parse_lever(d):
@@ -105,7 +127,7 @@ def parse_lever(d):
         if j.get("workplaceType") == "remote" and "remote" not in loc.lower():
             loc = (loc + " (Remote)").strip()
         out.append({"id": str(j.get("id")), "title": j.get("text", ""), "location": loc,
-                    "url": j.get("hostedUrl", ""), "posted": iso(j.get("createdAt"))})
+                    "url": j.get("hostedUrl", ""), "posted": iso(j.get("createdAt")), "desc": lever_desc(j)})
     return out
 
 
@@ -116,7 +138,8 @@ def parse_ashby(d):
         if j.get("isRemote") and "remote" not in loc.lower():
             loc = (loc + " (Remote)").strip()
         out.append({"id": str(j.get("id")), "title": j.get("title", ""), "location": loc,
-                    "url": j.get("jobUrl", ""), "posted": iso(j.get("publishedAt"))})
+                    "url": j.get("jobUrl", ""), "posted": iso(j.get("publishedAt")),
+                    "desc": j.get("descriptionPlain") or html_to_text(j.get("descriptionHtml"))})
     return out
 
 
@@ -126,12 +149,14 @@ def parse_amazon(d):
         path = j.get("job_path", "")
         out.append({"id": str(j.get("id_icims") or j.get("id") or path), "title": j.get("title", ""),
                     "location": j.get("normalized_location") or j.get("location", ""),
-                    "url": ("https://www.amazon.jobs" + path) if path.startswith("/") else path, "posted": ""})
+                    "url": ("https://www.amazon.jobs" + path) if path.startswith("/") else path, "posted": "",
+                    "desc": "\n".join(x for x in [html_to_text(j.get("description")), "Basic qualifications:\n" + html_to_text(j.get("basic_qualifications")),
+                                                 "Preferred qualifications:\n" + html_to_text(j.get("preferred_qualifications"))] if x.strip())})
     return out
 
 
 ATS = {
-    "greenhouse": (lambda t: f"https://boards-api.greenhouse.io/v1/boards/{t}/jobs", parse_greenhouse),
+    "greenhouse": (lambda t: f"https://boards-api.greenhouse.io/v1/boards/{t}/jobs?content=true", parse_greenhouse),
     "lever": (lambda t: f"https://api.lever.co/v0/postings/{t}?mode=json", parse_lever),
     "ashby": (lambda t: f"https://api.ashbyhq.com/posting-api/job-board/{t}", parse_ashby),
 }
@@ -146,7 +171,7 @@ def build(raw, company, ats, tier, now):
             continue
         j = {"id": f"{ats}:{company}:{r['id']}".lower().replace(" ", "-"), "company": company, "title": r["title"],
              "location": r["location"], "region": region_of(r["location"]), "category": cat, "url": r["url"],
-             "posted": r["posted"], "source": ats, "curated": False}
+             "posted": r["posted"], "source": ats, "curated": False, "_desc": (r.get("desc") or "")[:JD_MAX]}
         j["score"] = score(j, tier)
         jobs.append(j)
     return jobs
@@ -231,10 +256,20 @@ def main(argv):
         fresh = [j for j in old.get("jobs", []) if not j.get("curated") and not j.get("closed_on")]
     fresh += load_shortlist()
     healthy = {st["name"] for st in status if st["status"] == "ok"} if "--no-network" not in argv else set()
+    jds = {}
+    for j in fresh:
+        d = j.pop("_desc", "")
+        if d:
+            jds[j["id"]] = d
     merged = merge(old.get("jobs", []), fresh, healthy, now)
     for j in merged:  # old rows (closed or from a failed feed) get the current region rule too
         if not j.get("curated"):
             j["region"] = region_of(j.get("location", ""))
+    # Descriptions live in their own file (only India / no-country-remote roles, to keep the page light).
+    old_jds = json.loads(JDS_OUT.read_text(encoding="utf-8")).get("jds", {}) if JDS_OUT.exists() else {}
+    keep = {j["id"] for j in merged if j.get("region") in ("india", "remote") and not j.get("closed_on")}
+    all_jds = {k: v for k, v in {**old_jds, **jds}.items() if k in keep}
+    JDS_OUT.write_text(json.dumps({"generated_at": now.isoformat(timespec="seconds"), "jds": all_jds}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"generated_at": now.isoformat(timespec="seconds"), "sources": status, "jobs": merged}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     bad = [s for s in status if s["status"] == "error"]
