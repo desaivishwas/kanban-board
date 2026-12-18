@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LeetCode practice</title><link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml"><link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#3750d6"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Career"><meta name="apple-mobile-web-app-status-bar-style" content="default"><script src="assets/theme.js"></script><link rel="stylesheet" href="assets/app.css"></head><body>
+<a class="skip-link" href="#tbl">Skip to the problem list</a>
+<header class="top"><div class="brand"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="17" y="4" width="4" height="13" rx="1.5"/></svg></span>Career board</div>
+<nav class="tabs" aria-label="Pages"><a href="index.html">Kanban</a><a href="jobs.html">Job tracker</a><a href="resume.html">Resume builder</a><a class="on" href="leetcode.html" aria-current="page">LeetCode</a></nav>
+<div class="bar"></div></header>
+<div class="page-head"><div><h2>LeetCode practice</h2><p>One timed problem a day from the week's topic. Log every attempt honestly: time, and whether you solved it alone.</p></div>
+<div class="stats" id="stats" aria-live="polite"></div><button type="button" class="primary" id="logBtn">+ Log a problem</button></div>
+<div class="lc-top">
+<section class="rc-card" aria-labelledby="h-wk"><h3 id="h-wk">This week</h3><div id="wk"></div></section>
+<section class="rc-card" aria-labelledby="h-tm"><h3 id="h-tm">Timer</h3>
+<div class="lc-timer"><output id="clock" aria-live="off">25:00</output>
+<div class="seg" role="group" aria-label="Timer length"><button type="button" data-m="25" class="on">25 min</button><button type="button" data-m="45">45 min (2 mediums)</button></div></div>
+<div class="rc-act"><button type="button" class="primary" id="tgo">Start</button><button type="button" id="trs">Reset</button><button type="button" class="ghost" id="tlog" disabled>Log with this time</button></div>
+<p class="st mute">Interview rule: say the approach and the complexity out loud before you type.</p></section>
+<section class="rc-card" aria-labelledby="h-rd"><h3 id="h-rd">Interview readiness</h3><div id="rd"></div></section>
+<section class="rc-card" aria-labelledby="h-rs"><h3 id="h-rs">Re-solve queue</h3><div id="rs"></div></section>
+</div>
+<details open><summary>Progress by pattern</summary><div class="lc-bars" id="bars"></div></details>
+<div class="filters" id="filters" role="group" aria-label="Filters">
+<div class="seg" id="view" role="group" aria-label="View"><button type="button" data-v="core" class="on">Core list</button><button type="button" data-v="all">All NeetCode 150</button><button type="button" data-v="log">My log</button></div>
+<label class="sr" for="fpat">Pattern</label><select id="fpat"><option value="">All patterns</option></select>
+<label class="sr" for="fst">Status</label><select id="fst"><option value="">Any status</option><option value="todo">Not tried</option><option value="redo">Needs a re-solve</option><option value="done">Solved alone</option></select>
+<label class="sr" for="q">Search problems</label><input id="q" type="search" placeholder="Search problems">
+</div>
+<div class="count-line" id="count" aria-live="polite"></div>
+<div class="tablewrap" id="tbl" tabindex="-1"><table><thead id="thead"></thead><tbody id="rows"></tbody></table></div>
+<p class="note"><b>Core list</b> = the Blind 75 problems in NeetCode 150 that aren't Hard, plus the medium heap and advanced-graph problems. It's about the number of timed slots the 12-week plan has, so do these first and treat the rest as extra. Math and bit manipulation are left out of the weekly topics on purpose. Your log is saved in this browser only; with <b>Sheet sync</b> on it is also copied to your own Google Sheet. Use <b>Export</b> to back it up. Problem list: <a href="https://github.com/neetcode-gh/leetcode">neetcode-gh/leetcode</a> (MIT).</p>
+<dialog id="dlg" aria-labelledby="dt"><form method="dialog" id="form"><h3 id="dt">Log a problem</h3>
+<label for="fprob">Problem *</label><input type="text" id="fprob" list="plist" required maxlength="160" autocomplete="off" placeholder="Start typing a NeetCode 150 title, or any problem name">
+<datalist id="plist"></datalist>
+<p class="st mute" id="pinfo"></p>
+<div class="fields">
+<div class="full" id="customRow" hidden><label for="furl">Link (optional)</label><input type="text" id="furl" maxlength="300" placeholder="https://leetcode.com/problems/..."></div>
+<div id="cpatRow" hidden><label for="fcpat">Pattern</label><select id="fcpat"></select></div>
+<div id="cdifRow" hidden><label for="fcdif">Difficulty</label><select id="fcdif"><option value="E">Easy</option><option value="M" selected>Medium</option><option value="H">Hard</option></select></div>
+<div><label for="fdate">Date</label><input type="date" id="fdate" required></div>
+<div><label for="fkind">Kind</label><select id="fkind"><option value="timed">Timed problem</option><option value="resolve">Re-solve</option><option value="mock">Mock interview</option></select></div>
+<div><label for="fmin">Minutes taken</label><input type="number" id="fmin" min="1" max="240" step="1" inputmode="numeric" required></div>
+<div><label for="fres">Result</label><select id="fres"><option value="clean">Solved alone</option><option value="hint">Solved with a hint</option><option value="sol">Read the solution</option><option value="no">Not solved</option></select></div>
+<div class="full"><label for="fnote">The trick, in one line</label><input type="text" id="fnote" maxlength="300" placeholder="e.g. prefix sums + hashmap of counts; O(n) time, O(n) space"></div>
+</div>
+<p class="st err" id="ferr" role="alert"></p>
+<div class="row"><button type="button" class="del link danger" id="fdel">Delete</button><button type="button" id="fcancel">Cancel</button><button class="primary" id="fok" value="ok">Save</button></div></form></dialog>
+<input id="file" type="file" accept="application/json" hidden>
+<script src="assets/sync.js"></script><script src="assets/leetcode.js"></script></body></html>
