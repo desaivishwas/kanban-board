@@ -31,7 +31,7 @@ $('brm').onclick=function(){if(base[active]&&confirm('Remove the '+active+' base
 function loadFeed(){
   if(feed.jobs)return Promise.resolve();
   return Promise.all([fetch('data/jobs.json').then(function(r){return r.json()}),fetch('data/jds.json').then(function(r){return r.ok?r.json():{jds:{}}}).catch(function(){return {jds:{}}})])
-   .then(function(a){feed.jobs=a[0].jobs||[];feed.jds=a[1].jds||{}}).catch(function(){feed.jobs=[];feed.jds={}});
+   .then(function(a){feed.jobs=a[0].jobs||[];feed.jds=a[1].jds||{};var m=jget('careerManualJobs.v1',[]);m.forEach(function(x){if(x.desc)feed.jds[x.id]=x.desc});feed.jobs=m.concat(feed.jobs)}).catch(function(){feed.jobs=[];feed.jds={}});
 }
 function results(){
   var q=$('jq').value.trim().toLowerCase(),L=$('jlist');L.innerHTML='';
