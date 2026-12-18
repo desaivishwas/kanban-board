@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resume check</title>
+<link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml"><link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#3750d6"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Career"><meta name="apple-mobile-web-app-status-bar-style" content="default"><script src="assets/theme.js"></script><link rel="stylesheet" href="assets/app.css"></head><body>
+<a class="skip-link" href="#res">Skip to the results</a>
+<header class="top"><div class="brand"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="17" y="4" width="4" height="13" rx="1.5"/></svg></span>Career board</div>
+<nav class="tabs" aria-label="Pages"><a href="index.html">Kanban</a><a href="jobs.html">Job tracker</a><a class="on" href="resume.html" aria-current="page">Resume check</a></nav>
+<div class="bar"></div></header>
+<div class="page-head"><div><h2>Resume check</h2><p>Paste your resume and a job description. See which skills the posting asks for, what your resume is missing, and what to tighten.</p></div></div>
+<div class="rc-in">
+<section><div class="rc-lab"><label for="cv">Your resume (plain text)</label><span class="mute st" id="cvn"></span></div><textarea id="cv" rows="14" placeholder="Paste the text of your resume here"></textarea>
+<div class="rc-act"><button type="button" class="ghost" id="clr">Clear saved resume</button></div></section>
+<section><div class="rc-lab"><label for="jd">Job description</label><span class="mute st" id="jdn"></span></div><textarea id="jd" rows="14" placeholder="Paste the full job posting here"></textarea>
+<div class="rc-act"><button type="button" class="primary" id="go">Check match</button><button type="button" class="ghost" id="clj">Clear</button></div></section>
+</div>
+<p class="note privacy"><b>Private by design.</b> The check runs in your browser. Nothing is uploaded or synced. Your resume text is kept in this browser only (so you paste it once); use <b>Clear saved resume</b> to remove it. This is a keyword and hygiene check, not a verdict. Only add a skill to your resume if you can defend it in an interview.</p>
+<main class="rc-out" id="res" tabindex="-1" aria-live="polite"></main>
+<script src="assets/resumecheck.js"></script><script src="assets/resume.js"></script></body></html>

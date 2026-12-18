@@ -2,11 +2,13 @@
 'use strict';
 var KEY='careerJobStatus.v1';
 var CATS=[['','All roles'],['ai','AI engineer'],['de','Data engineer'],['fde','Forward deployed']];
-var REGIONS=[['','Anywhere'],['ir','India + Remote'],['india','India'],['remote','Remote'],['abroad','Abroad']];
+var REGIONS=[['india','India'],['ir','India + remote'],['remote','Remote (no country)'],['abroad','Abroad'],['','Everywhere']];
 var STATUSES=['','Saved','Applied','Skip','Stale'];
 var st={};try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 var DREAM=['Anthropic','GitLab','Google','Sarvam'];
-var f={cat:'',region:'ir',holdDream:true,q:'',fresh:false,hideSkip:true,hideStale:true,closed:false,sort:'score',dir:-1};
+var CITIES=[['','All cities'],['bengaluru','Bengaluru'],['hyderabad','Hyderabad'],['pune','Pune'],['ncr','Delhi NCR'],['mumbai','Mumbai'],['chennai','Chennai']];
+function cityOf(l){l=(l||'').toLowerCase();if(/bengaluru|bangalore/.test(l))return 'bengaluru';if(/hyderabad/.test(l))return 'hyderabad';if(/pune/.test(l))return 'pune';if(/gurgaon|gurugram|noida|delhi|ncr/.test(l))return 'ncr';if(/mumbai|navi mumbai/.test(l))return 'mumbai';if(/chennai/.test(l))return 'chennai';return ''}
+var f={cat:'',region:'india',city:'',holdDream:true,q:'',fresh:false,hideSkip:true,hideStale:true,closed:false,sort:'score',dir:-1};
 var PAGE=50,page=1;var data={jobs:[],sources:[]};
 var $=function(id){return document.getElementById(id)};
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
@@ -34,6 +36,7 @@ function links(){
 function chips(host,list,key,label){var w=el('span','seg');w.setAttribute('role','group');w.setAttribute('aria-label',label);list.forEach(function(x){var b=el('button',f[key]===x[0]?'on':'',x[1]);b.type='button';b.setAttribute('aria-pressed',f[key]===x[0]);b.onclick=function(){f[key]=x[0];draw()};w.appendChild(b)});host.appendChild(w)}
 function toggle(host,key,label){var b=el('button','chip'+(f[key]?' on':''),label);b.type='button';b.setAttribute('aria-pressed',!!f[key]);b.onclick=function(){f[key]=!f[key];draw()};host.appendChild(b)}
 function filters(){var h=$('filters');h.innerHTML='';chips(h,CATS,'cat','Role type');chips(h,REGIONS,'region','Region');
+  var cs=el('select','citysel');cs.setAttribute('aria-label','City');CITIES.forEach(function(c){var o=el('option','',c[1]);o.value=c[0];cs.appendChild(o)});cs.value=f.city;cs.onchange=function(){f.city=cs.value;page=1;rows()};h.appendChild(cs);
   toggle(h,'fresh','New in 7 days');toggle(h,'hideSkip','Hide skipped');toggle(h,'hideStale','Hide stale');toggle(h,'closed','Show closed');toggle(h,'holdDream','Hold top-choice companies');
   var q=el('input');q.type='search';q.placeholder='Search company or role';q.setAttribute('aria-label','Search company or role');q.value=f.q;q.oninput=function(){f.q=q.value;page=1;rows()};h.appendChild(q);
   if(f.q&&document.activeElement===document.body)q.focus()}
@@ -41,6 +44,7 @@ function pass(j){
   if(!f.closed&&j.closed_on)return false;
   if(f.cat&&j.category!==f.cat)return false;
   if(f.region==='ir'){if(j.region!=='india'&&j.region!=='remote')return false}else if(f.region&&j.region!==f.region)return false;
+  if(f.city&&cityOf(j.location)!==f.city)return false;
   if(f.holdDream&&DREAM.indexOf(j.company)>-1)return false;
   if(f.hideSkip&&st[j.id]==='Skip')return false;
   if(f.hideStale&&st[j.id]==='Stale')return false;

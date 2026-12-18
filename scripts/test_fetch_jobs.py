@@ -22,7 +22,12 @@ class T(unittest.TestCase):
     def test_region(self):
         self.assertEqual(F.region_of("Bengaluru, Karnataka"), "india")
         self.assertEqual(F.region_of("Remote - India"), "india")
-        self.assertEqual(F.region_of("Remote (US)"), "remote")
+        self.assertEqual(F.region_of("Remote (US)"), "abroad")
+        self.assertEqual(F.region_of("San Francisco (Remote)"), "abroad")
+        self.assertEqual(F.region_of("Remote"), "remote")
+        self.assertEqual(F.region_of("Distributed"), "remote")
+        self.assertEqual(F.region_of("APAC (Remote)"), "remote")
+        self.assertEqual(F.region_of("Pune, on-site"), "india")
         self.assertEqual(F.region_of("London, UK"), "abroad")
         self.assertEqual(F.region_of(""), "unknown")
     def test_parsers(self):

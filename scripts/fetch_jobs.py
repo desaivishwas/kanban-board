@@ -41,19 +41,28 @@ def classify(title):
     return None
 
 
+REMOTE_WORDS = re.compile(r"remote|anywhere|distributed|global|worldwide|work from home|wfh|hybrid", re.I)
+
+
 def region_of(location):
+    """india | remote | abroad | unknown.
+    'remote' now means remote with no country named (or APAC/Asia), i.e. plausibly open from India.
+    'San Francisco (Remote)' or 'Remote (US)' name a place, so they are 'abroad' (usually not open to him)."""
     loc = location or ""
     if INDIA.search(loc):
         return "india"
-    if re.search(r"remote|anywhere|distributed", loc, re.I):
-        return "remote"
+    if REMOTE_WORDS.search(loc):
+        rest = re.sub(r"[()\-,/&|]+", " ", REMOTE_WORDS.sub(" ", loc)).strip()
+        if not rest or re.fullmatch(r"(apac|asia|asia pacific|emea and apac|\s)+", rest, re.I):
+            return "remote"
+        return "abroad"
     return "abroad" if loc.strip() else "unknown"
 
 
 def score(job, tier=""):
     s = 40
     s += {"ai": 20, "fde": 10, "de": 10}.get(job["category"], 0)
-    s += {"india": 25, "remote": 8, "abroad": 0, "unknown": 0}.get(job["region"], 0)
+    s += {"india": 35, "remote": 12, "abroad": -10, "unknown": 0}.get(job["region"], 0)
     if tier == "dream":
         s += 10
     t = job["title"].lower()
@@ -209,7 +218,7 @@ def main(argv):
             try:
                 got = []
                 for q in am.get("queries", []):
-                    qs = urllib.parse.urlencode({"base_query": q, "loc_query": am.get("location", "India"), "result_limit": 50, "sort": "recent"})
+                    qs = urllib.parse.urlencode({"base_query": q, "loc_query": am.get("location", "India"), "normalized_country_code[]": "IND", "result_limit": 50, "sort": "recent"})
                     got += build(parse_amazon(http_json("https://www.amazon.jobs/en/search.json?" + qs)), "Amazon", "amazon", "target", now)
                 uniq = {j["id"]: j for j in got}
                 fresh += list(uniq.values())
@@ -223,6 +232,9 @@ def main(argv):
     fresh += load_shortlist()
     healthy = {st["name"] for st in status if st["status"] == "ok"} if "--no-network" not in argv else set()
     merged = merge(old.get("jobs", []), fresh, healthy, now)
+    for j in merged:  # old rows (closed or from a failed feed) get the current region rule too
+        if not j.get("curated"):
+            j["region"] = region_of(j.get("location", ""))
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"generated_at": now.isoformat(timespec="seconds"), "sources": status, "jobs": merged}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     bad = [s for s in status if s["status"] == "error"]
