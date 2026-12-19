@@ -272,3 +272,8 @@ dialog input[type=text]#fprob{width:100%}
 .lc-bl .badge,#tlog{white-space:nowrap}
 @media (max-width:760px){nav.tabs{max-width:100%;overflow-x:auto;scrollbar-width:none}nav.tabs a{white-space:nowrap;padding:0 .4rem;font-size:.85rem}}
 [hidden]{display:none!important}
+
+.lc-sec{margin-top:.25rem}
+.lc-sec>.lc-top{margin:0;padding:.25rem 0 .5rem;max-width:none}.lc-sec>.lc-bars{padding-top:0}
+td.vid a{white-space:nowrap;font-weight:600;text-decoration:none;color:var(--acc)}
+@media (max-width:760px){td.vid{grid-column:2}}

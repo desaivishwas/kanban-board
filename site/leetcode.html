@@ -4,9 +4,9 @@
 <header class="top"><div class="brand"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="17" y="4" width="4" height="13" rx="1.5"/></svg></span>Career board</div>
 <nav class="tabs" aria-label="Pages"><a href="index.html">Kanban</a><a href="jobs.html">Job tracker</a><a href="resume.html">Resume builder</a><a class="on" href="leetcode.html" aria-current="page">LeetCode</a></nav>
 <div class="bar"></div></header>
-<div class="page-head"><div><h2>LeetCode practice</h2><p>One timed problem a day from the week's topic. Log every attempt honestly: time, and whether you solved it alone.</p></div>
+<div class="page-head"><div><h2>LeetCode practice</h2></div>
 <div class="stats" id="stats" aria-live="polite"></div><button type="button" class="primary" id="logBtn">+ Log a problem</button></div>
-<div class="lc-top">
+<details class="lc-sec"><summary>This week, timer and readiness</summary><div class="lc-top">
 <section class="rc-card" aria-labelledby="h-wk"><h3 id="h-wk">This week</h3><div id="wk"></div></section>
 <section class="rc-card" aria-labelledby="h-tm"><h3 id="h-tm">Timer</h3>
 <div class="lc-timer"><output id="clock" aria-live="off">25:00</output>
@@ -15,8 +15,8 @@
 <p class="st mute">Interview rule: say the approach and the complexity out loud before you type.</p></section>
 <section class="rc-card" aria-labelledby="h-rd"><h3 id="h-rd">Interview readiness</h3><div id="rd"></div></section>
 <section class="rc-card" aria-labelledby="h-rs"><h3 id="h-rs">Re-solve queue</h3><div id="rs"></div></section>
-</div>
-<details open><summary>Progress by pattern</summary><div class="lc-bars" id="bars"></div></details>
+</div></details>
+<details class="lc-sec"><summary>Progress by pattern</summary><div class="lc-bars" id="bars"></div></details>
 <div class="filters" id="filters" role="group" aria-label="Filters">
 <div class="seg" id="view" role="group" aria-label="View"><button type="button" data-v="core" class="on">Core list</button><button type="button" data-v="all">All NeetCode 150</button><button type="button" data-v="log">My log</button></div>
 <label class="sr" for="fpat">Pattern</label><select id="fpat"><option value="">All patterns</option></select>
@@ -25,7 +25,7 @@
 </div>
 <div class="count-line" id="count" aria-live="polite"></div>
 <div class="tablewrap" id="tbl" tabindex="-1"><table><thead id="thead"></thead><tbody id="rows"></tbody></table></div>
-<p class="note"><b>Core list</b> = the Blind 75 problems in NeetCode 150 that aren't Hard, plus the medium heap and advanced-graph problems. It's about the number of timed slots the 12-week plan has, so do these first and treat the rest as extra. Math and bit manipulation are left out of the weekly topics on purpose. Your log is saved in this browser only; with <b>Sheet sync</b> on it is also copied to your own Google Sheet. Use <b>Export</b> to back it up. Problem list: <a href="https://github.com/neetcode-gh/leetcode">neetcode-gh/leetcode</a> (MIT).</p>
+<details class="lc-sec"><summary>About this page</summary><p class="st mute">Problem links open LeetCode; the 7 that need LeetCode Premium open a free copy on LintCode instead. The video link is NeetCode's own solution walkthrough on YouTube. <b>Core list</b> = the Blind 75 problems in NeetCode 150 that aren't Hard, plus the medium heap and advanced-graph problems. It's about the number of timed slots the 12-week plan has, so do these first and treat the rest as extra. Math and bit manipulation are left out of the weekly topics on purpose. Your log is saved in this browser only; with <b>Sheet sync</b> on it is also copied to your own Google Sheet. Use <b>Export</b> to back it up. Problem list: <a href="https://github.com/neetcode-gh/leetcode">neetcode-gh/leetcode</a> (MIT).</p></details>
 <dialog id="dlg" aria-labelledby="dt"><form method="dialog" id="form"><h3 id="dt">Log a problem</h3>
 <label for="fprob">Problem *</label><input type="text" id="fprob" list="plist" required maxlength="160" autocomplete="off" placeholder="Start typing a NeetCode 150 title, or any problem name">
 <datalist id="plist"></datalist>
