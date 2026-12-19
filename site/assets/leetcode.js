@@ -65,10 +65,13 @@ function stats(A){var t=today(),wn=weekNo(t),ws=weekStart(Math.max(wn,1)),we=add
   return {wn:wn,w:w,ws:ws,we:we,thisWk:thisWk}}
 function bar(n,of,cls){var b=el('div','lc-meter'+(cls?' '+cls:''));b.setAttribute('role','progressbar');b.setAttribute('aria-valuemin',0);b.setAttribute('aria-valuemax',of);b.setAttribute('aria-valuenow',Math.min(n,of));
   var f=el('span');f.style.width=(of?Math.min(100,n/of*100):0)+'%';b.appendChild(f);return b}
-// Premium LeetCode problems link to a free copy of the same problem (LintCode) so nothing sits behind a paywall.
-function probUrl(p){return p.pr?p.f:lcUrl(p.s)}
+// Premium LeetCode problems link to the free NeetCode page for the same problem so nothing sits behind a paywall.
+function ncUrl(p){return 'https://neetcode.io/problems/'+p.nc+'/question'}
+function probUrl(p){return p.pr?ncUrl(p):lcUrl(p.s)}
 function probLink(p){var a=el('a','',p.t);a.href=probUrl(p);a.target='_blank';a.rel='noopener';return a}
-function vidCell(p){var td=el('td','vid');if(p.v){var a=el('a','','\u25B6 Video');a.href='https://www.youtube.com/watch?v='+encodeURIComponent(p.v);a.target='_blank';a.rel='noopener';a.setAttribute('aria-label','NeetCode video for '+p.t);td.appendChild(a)}else td.appendChild(el('span','mute','\u2013'));return td}
+function ext(href,text,label){var a=el('a','',text);a.href=href;a.target='_blank';a.rel='noopener';a.setAttribute('aria-label',label);return a}
+function vidCell(p){var td=el('td','vid');if(p.v)td.appendChild(ext('https://www.youtube.com/watch?v='+encodeURIComponent(p.v),'\u25B6 Video','NeetCode video for '+p.t));
+  td.appendChild(ext(ncUrl(p),'NeetCode','Open '+p.t+' on NeetCode'));return td}
 function logBtn(p,kind){var b=el('button','ghost lc-log','Log');b.type='button';b.setAttribute('aria-label','Log '+p.t);b.onclick=function(){openDlg(null,p,kind)};return b}
 function week(A,S){var box=$('wk');box.innerHTML='';
   if(S.wn<1){box.appendChild(el('p','st','The plan starts on '+fmtDay(PLAN_START)+'.'));return}
@@ -124,7 +127,7 @@ function table(A){var rows=$('rows');rows.innerHTML='';var q=$('q').value.trim()
   head(['#','Problem','Pattern','Difficulty','Solution','Last attempt','Best clean','Tries','']);
   var list=P.filter(function(p){return (view==='all'||p.core)&&(!fp||p.p===fp)&&(!fs||status(A[p.s])===fs)&&(!q||p.t.toLowerCase().indexOf(q)>-1)});
   list.forEach(function(p){var a=A[p.s],tr=el('tr'+'');if(a)tr.className=status(a)==='done'?'applied':'';
-    tr.appendChild(el('td','no',String(p.n)));var td=el('td');td.appendChild(probLink(p));if(p.core&&view==='all')td.appendChild(el('span','badge','core'));if(p.pr){var fb=el('span','badge','free copy');fb.title='LeetCode Premium problem: this link opens the free LintCode version';td.appendChild(fb)}tr.appendChild(td);
+    tr.appendChild(el('td','no',String(p.n)));var td=el('td');td.appendChild(probLink(p));if(p.core&&view==='all')td.appendChild(el('span','badge','core'));if(p.pr){var fb=el('span','badge','on NeetCode');fb.title='LeetCode Premium problem: this link opens the free NeetCode page';td.appendChild(fb)}tr.appendChild(td);
     tr.appendChild(el('td','st',p.p));tr.appendChild(el('td')).appendChild(el('span','badge d-'+p.d,DIF[p.d]));tr.appendChild(vidCell(p));
     var last=a&&a[a.length-1];var lt=el('td','st');if(last){lt.appendChild(el('span','res r-'+last.res,RES[last.res]));lt.appendChild(el('span','mute',' '+fmtDay(last.date)))}else lt.appendChild(el('span','mute','–'));tr.appendChild(lt);
     var cl=a&&a.filter(function(e){return e.res==='clean'}).map(function(e){return e.min});tr.appendChild(el('td','num',cl&&cl.length?Math.min.apply(null,cl)+' min':'–'));
