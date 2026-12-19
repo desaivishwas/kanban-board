@@ -278,3 +278,19 @@ dialog input[type=text]#fprob{width:100%}
 td.vid a{white-space:nowrap;font-weight:600;text-decoration:none;color:var(--acc)}
 @media (max-width:760px){td.vid{grid-column:2}}
 td.vid a+a{margin-left:.7rem;font-weight:500;color:var(--mute)}td.vid a+a:hover{color:var(--acc)}
+
+/* System design page */
+.sd-steps{margin:.2rem 0 .4rem;padding-left:1.2rem;display:flex;flex-direction:column;gap:.35rem;font-size:.9rem}
+.sd-steps .mute{font-size:.78rem}
+td.sd-topic{min-width:260px;max-width:440px}
+td.sd-topic>b{display:block}
+.sd-ask{margin:.15rem 0 .2rem;font-style:italic}
+details.sd-cover{margin:0;padding:0;border:0;background:none;box-shadow:none;width:auto;max-width:none}
+.sd-cover summary{min-height:30px;font-size:.8rem;color:var(--acc);font-weight:600;width:max-content}
+.sd-cover>ul{margin-bottom:.2rem}
+.sd-cover ul{margin:.3rem 0 .2rem;padding-left:1.1rem;font-size:.84rem;display:flex;flex-direction:column;gap:.15rem}
+td.sd-res{min-width:200px;max-width:320px}
+td.sd-res a{display:block;font-size:.84rem;line-height:1.35;padding:.1rem 0;color:var(--acc)}
+tr.flash>td{background:var(--acc-soft);transition:background var(--t)}
+@media (max-width:760px){td.sd-topic,td.sd-res{max-width:none;min-width:0}}
+@media (max-width:760px){td.sd-wk::before{content:"Plan week "}}

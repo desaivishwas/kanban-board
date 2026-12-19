@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>System design and RAG</title><link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml"><link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#3750d6"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Career"><meta name="apple-mobile-web-app-status-bar-style" content="default"><script src="assets/theme.js"></script><link rel="stylesheet" href="assets/app.css"></head><body>
+<a class="skip-link" href="#tbl">Skip to the topic list</a>
+<header class="top"><div class="brand"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="17" y="4" width="4" height="13" rx="1.5"/></svg></span>Career board</div>
+<nav class="tabs" aria-label="Pages"><a href="index.html">Kanban</a><a href="jobs.html">Job tracker</a><a href="resume.html">Resume builder</a><a href="leetcode.html">LeetCode</a><a class="on" href="design.html" aria-current="page">System design</a></nav>
+<div class="bar"></div></header>
+<div class="page-head"><div><h2>System design &amp; RAG</h2><p>Topics, links and a session log for system design, LLM systems and RAG.</p></div>
+<div class="stats" id="stats" aria-live="polite"></div><button type="button" class="primary" id="logBtn">+ Log a session</button></div>
+<details class="lc-sec" open><summary>This week, timer and framework</summary><div class="lc-top">
+<section class="rc-card" aria-labelledby="h-wk"><h3 id="h-wk">This week</h3><div id="wk"></div></section>
+<section class="rc-card" aria-labelledby="h-tm"><h3 id="h-tm">Timer</h3>
+<div class="lc-timer"><output id="clock" aria-live="off">45:00</output>
+<div class="seg" role="group" aria-label="Timer length"><button type="button" data-m="45" class="on">45 min (interview)</button><button type="button" data-m="60">60 min (study)</button></div></div>
+<div class="rc-act"><button type="button" class="primary" id="tgo">Start</button><button type="button" id="trs">Reset</button><button type="button" class="ghost" id="tlog" disabled>Log with this time</button></div>
+<p class="st mute">Sketch on paper or Excalidraw and talk out loud, as if someone is listening.</p></section>
+<section class="rc-card" aria-labelledby="h-fw"><h3 id="h-fw">The 4 steps (45 min)</h3>
+<ol class="sd-steps">
+<li><b>Requirements</b> <span class="mute">5–8 min</span><br><span class="st">Functional, non-functional, scale numbers. Ask before you draw.</span></li>
+<li><b>High-level design</b> <span class="mute">10–15 min</span><br><span class="st">APIs, data model, the main boxes and the data flow.</span></li>
+<li><b>Deep dive</b> <span class="mute">15–20 min</span><br><span class="st">One or two hard parts: the ones the interviewer steers you to.</span></li>
+<li><b>Trade-offs</b> <span class="mute">5 min</span><br><span class="st">Bottlenecks, failure modes, what changes at 10×.</span></li>
+</ol>
+<p class="st"><b>For any LLM or RAG system, also cover:</b> evals, latency and cost budget, guardrails, fallbacks, data freshness.</p></section>
+<section class="rc-card" aria-labelledby="h-rs"><h3 id="h-rs">Review queue</h3><div id="rs"></div></section>
+</div></details>
+<details class="lc-sec"><summary>Progress by track</summary><div class="lc-bars" id="bars"></div></details>
+<div class="filters" id="filters" role="group" aria-label="Filters">
+<div class="seg" id="view" role="group" aria-label="View"><button type="button" data-v="plan" class="on">Plan topics</button><button type="button" data-v="all">All topics</button><button type="button" data-v="log">My log</button></div>
+<label class="sr" for="ftrk">Track</label><select id="ftrk"><option value="">All tracks</option></select>
+<label class="sr" for="fst">Status</label><select id="fst"><option value="">Any status</option><option value="todo">Not started</option><option value="redo">Needs another go</option><option value="done">Solid</option></select>
+<label class="sr" for="q">Search topics</label><input id="q" type="search" placeholder="Search topics">
+</div>
+<div class="count-line" id="count" aria-live="polite"></div>
+<div class="tablewrap" id="tbl" tabindex="-1"><table><thead id="thead"></thead><tbody id="rows"></tbody></table></div>
+<details class="lc-sec"><summary>About this page</summary><p class="st mute"><b>Plan topics</b> are the system design topics of the 12-week plan, in the week they are due. <b>All topics</b> adds the foundations, the RAG building blocks and the ML system design framework. Each topic has an interview question to practise, what a good answer covers, and free links to read first. Log a session after each one: <b>Study</b> (reading or videos), <b>Timed sketch</b> (a full design on your own, out loud, against the clock) or <b>Mock design</b> (with someone else). A topic you rate <i>Shaky</i> or <i>Couldn't finish</i> comes back in the review queue after a week; a first <i>Solid</i> comes back after three weeks; two <i>Solid</i> in a row and it's done. Your log is saved in this browser only; with <b>Sheet sync</b> on it is also copied to your own Google Sheet. Use <b>Export</b> to back it up. Topics and links live in <code>site/data/design-topics.json</code>.</p></details>
+<dialog id="dlg" aria-labelledby="dt"><form method="dialog" id="form"><h3 id="dt">Log a session</h3>
+<label for="ftop">Topic *</label><input type="text" id="ftop" list="tlist" required maxlength="160" autocomplete="off" placeholder="Start typing a topic, or name your own (e.g. Design Uber)">
+<datalist id="tlist"></datalist>
+<p class="st mute" id="tinfo"></p>
+<div class="fields">
+<div id="ctrkRow" hidden><label for="fctrk">Track</label><select id="fctrk"></select></div>
+<div><label for="fdate">Date</label><input type="date" id="fdate" required></div>
+<div><label for="fkind">Kind</label><select id="fkind"><option value="study">Study</option><option value="sketch">Timed sketch</option><option value="mock">Mock design</option></select></div>
+<div><label for="fmin">Minutes</label><input type="number" id="fmin" min="1" max="300" step="1" inputmode="numeric" required></div>
+<div><label for="fres">How it went</label><select id="fres"><option value="solid">Solid: could explain it to an interviewer</option><option value="shaky">Shaky: gaps in the deep dive</option><option value="stuck">Couldn't finish</option></select></div>
+<div class="full"><label for="fnote">The key trade-off, in one line</label><input type="text" id="fnote" maxlength="300" placeholder="e.g. rerank top 50 with a cross-encoder: +150 ms, much better precision"></div>
+<div class="full"><label for="furl">Sketch or notes link (optional)</label><input type="text" id="furl" maxlength="300" placeholder="https://excalidraw.com/..."></div>
+</div>
+<p class="st err" id="ferr" role="alert"></p>
+<div class="row"><button type="button" class="del link danger" id="fdel">Delete</button><button type="button" id="fcancel">Cancel</button><button class="primary" id="fok" value="ok">Save</button></div></form></dialog>
+<input id="file" type="file" accept="application/json" hidden>
+<script src="assets/sync.js"></script><script src="assets/design.js"></script></body></html>
