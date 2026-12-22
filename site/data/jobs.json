@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T02:19:41+00:00",
+ "generated_at": "2026-12-22T09:24:20+00:00",
  "sources": [
   {
    "name": "Anthropic",
@@ -159,7 +159,7 @@
    "name": "Meesho",
    "ats": "lever",
    "status": "ok",
-   "count": 1,
+   "count": 0,
    "error": ""
   },
   {
@@ -229,7 +229,7 @@
    "name": "Amazon",
    "ats": "amazon",
    "status": "ok",
-   "count": 28,
+   "count": 26,
    "error": ""
   }
  ],
@@ -247,7 +247,7 @@
    "curated": false,
    "score": 100,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5461252008",
@@ -262,7 +262,7 @@
    "curated": false,
    "score": 100,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5486776008",
@@ -277,7 +277,7 @@
    "curated": false,
    "score": 100,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5507935008",
@@ -292,7 +292,7 @@
    "curated": false,
    "score": 100,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5447368008",
@@ -307,7 +307,7 @@
    "curated": false,
    "score": 100,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:gitlab:8940982002",
@@ -322,7 +322,7 @@
    "curated": false,
    "score": 100,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:sarvam-ai:e7f783e8-6378-4158-97d5-48a397a91698",
@@ -337,7 +337,7 @@
    "curated": false,
    "score": 100,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:sarvam-ai:fcb15601-6440-41f7-aa79-b9992057a4b2",
@@ -352,7 +352,7 @@
    "curated": false,
    "score": 100,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:sarvam-ai:327d0c5d-b58f-4ed3-8df7-555b7ee39a91",
@@ -367,7 +367,7 @@
    "curated": false,
    "score": 100,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10598396",
@@ -382,7 +382,7 @@
    "curated": false,
    "score": 99,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10598398",
@@ -397,7 +397,8 @@
    "curated": false,
    "score": 99,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T02:19:41+00:00",
+   "closed_on": "2026-12-22"
   },
   {
    "id": "amazon:amazon:10633235",
@@ -412,7 +413,7 @@
    "curated": false,
    "score": 99,
    "first_seen": "2026-12-18T23:50:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10630587",
@@ -427,7 +428,7 @@
    "curated": false,
    "score": 99,
    "first_seen": "2026-12-16T13:41:42+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10628689",
@@ -442,7 +443,7 @@
    "curated": false,
    "score": 99,
    "first_seen": "2026-12-17T08:46:00+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10621188",
@@ -457,7 +458,7 @@
    "curated": false,
    "score": 99,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10603086",
@@ -472,7 +473,7 @@
    "curated": false,
    "score": 99,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10598131",
@@ -487,7 +488,7 @@
    "curated": false,
    "score": 99,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:15",
@@ -504,7 +505,7 @@
    "note": "#15 · Apply now · To verify",
    "score": 99,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:17",
@@ -521,7 +522,7 @@
    "note": "#17 · Apply now · To verify",
    "score": 99,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:36",
@@ -538,7 +539,7 @@
    "note": "#36 · Check · To verify",
    "score": 99,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:30",
@@ -555,7 +556,7 @@
    "note": "#30 · Check · To verify",
    "score": 99,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:gitlab:8987961002",
@@ -570,7 +571,7 @@
    "curated": false,
    "score": 97,
    "first_seen": "2026-12-22T02:19:41+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:33",
@@ -587,7 +588,7 @@
    "note": "#33 · Check · To verify",
    "score": 95,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10554616",
@@ -602,7 +603,7 @@
    "curated": false,
    "score": 95,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10590899",
@@ -617,7 +618,7 @@
    "curated": false,
    "score": 95,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10595131",
@@ -632,7 +633,7 @@
    "curated": false,
    "score": 95,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10602100",
@@ -663,7 +664,7 @@
    "curated": false,
    "score": 95,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10621187",
@@ -678,7 +679,7 @@
    "curated": false,
    "score": 95,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:11",
@@ -695,7 +696,7 @@
    "note": "#11 · Stretch · To verify",
    "score": 95,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:31",
@@ -712,7 +713,7 @@
    "note": "#31 · Check · To verify",
    "score": 95,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:26",
@@ -729,22 +730,7 @@
    "note": "#26 · Check · To verify",
    "score": 95,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:databricks:8593505002",
-   "company": "Databricks",
-   "title": "Specialist Solutions Architect - AI/ML",
-   "location": "Mumbai, India",
-   "region": "india",
-   "category": "ai",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8593505002",
-   "posted": "2026-12-21T03:56:11-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 95,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8585164002",
@@ -759,7 +745,22 @@
    "curated": false,
    "score": 95,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:databricks:8593505002",
+   "company": "Databricks",
+   "title": "Specialist Solutions Architect - AI/ML",
+   "location": "Mumbai, India",
+   "region": "india",
+   "category": "ai",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8593505002",
+   "posted": "2026-12-21T03:56:11-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 95,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:29",
@@ -776,7 +777,7 @@
    "note": "#29 · Check · To verify",
    "score": 95,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:27",
@@ -793,7 +794,7 @@
    "note": "#27 · Check · To verify",
    "score": 95,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:32",
@@ -810,7 +811,7 @@
    "note": "#32 · Check · To verify",
    "score": 95,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:34",
@@ -827,7 +828,7 @@
    "note": "#34 · Check · To verify",
    "score": 95,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:meesho:f2de8c5f-1636-428d-aaea-af1400142975",
@@ -842,7 +843,8 @@
    "curated": false,
    "score": 95,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T02:19:41+00:00",
+   "closed_on": "2026-12-22"
   },
   {
    "id": "ashby:openai:28cd6fe2-4096-426b-8b08-52a66458e2c6",
@@ -857,7 +859,7 @@
    "curated": false,
    "score": 95,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:bf036b23-cd23-46d0-a02f-4b1483f4698a",
@@ -872,7 +874,7 @@
    "curated": false,
    "score": 95,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:40",
@@ -889,7 +891,7 @@
    "note": "#40 · Check · Live (checked 6 Dec)",
    "score": 95,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:35",
@@ -906,7 +908,7 @@
    "note": "#35 · Stretch · To verify",
    "score": 95,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:12",
@@ -923,7 +925,7 @@
    "note": "#12 · Safety · To verify",
    "score": 95,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:8",
@@ -940,7 +942,7 @@
    "note": "#8 · Stretch · To verify",
    "score": 95,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:sarvam-ai:98a3eeee-68b8-4555-bdc6-3dd683980343",
@@ -955,7 +957,7 @@
    "curated": false,
    "score": 95,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:28",
@@ -972,7 +974,7 @@
    "note": "#28 · Check · To verify",
    "score": 95,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:twilio:8258587",
@@ -982,12 +984,12 @@
    "region": "india",
    "category": "ai",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
-   "posted": "2026-12-21T10:29:23-05:00",
+   "posted": "2026-12-22T00:31:36-05:00",
    "source": "greenhouse",
    "curated": false,
    "score": 95,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:16",
@@ -1004,7 +1006,7 @@
    "note": "#16 · Apply now · To verify",
    "score": 95,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:41",
@@ -1021,7 +1023,7 @@
    "note": "#41 · Stretch · Live (checked 6 Dec)",
    "score": 91,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10616803",
@@ -1036,7 +1038,7 @@
    "curated": false,
    "score": 89,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10601582",
@@ -1067,7 +1069,7 @@
    "curated": false,
    "score": 89,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10620761",
@@ -1082,7 +1084,7 @@
    "curated": false,
    "score": 89,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10624190",
@@ -1097,7 +1099,7 @@
    "curated": false,
    "score": 89,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10634088",
@@ -1112,7 +1114,7 @@
    "curated": false,
    "score": 89,
    "first_seen": "2026-12-21T09:27:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10609176",
@@ -1127,7 +1129,7 @@
    "curated": false,
    "score": 89,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10633440",
@@ -1142,7 +1144,7 @@
    "curated": false,
    "score": 89,
    "first_seen": "2026-12-18T23:50:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10625885",
@@ -1157,7 +1159,7 @@
    "curated": false,
    "score": 89,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10615110",
@@ -1190,7 +1192,7 @@
    "note": "#1 · Apply now · To verify",
    "score": 89,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:39",
@@ -1207,7 +1209,7 @@
    "note": "#39 · Apply now · Live (checked 6 Dec)",
    "score": 89,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:netomi:929d62de-1e00-4b54-ba38-3378cc440fb2",
@@ -1222,7 +1224,7 @@
    "curated": false,
    "score": 89,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:3",
@@ -1239,7 +1241,7 @@
    "note": "#3 · Apply now · To verify",
    "score": 89,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10621189",
@@ -1254,7 +1256,7 @@
    "curated": false,
    "score": 87,
    "first_seen": "2026-12-17T19:16:36+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10596568",
@@ -1269,7 +1271,7 @@
    "curated": false,
    "score": 87,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:7845325002",
@@ -1284,7 +1286,7 @@
    "curated": false,
    "score": 87,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8679982002",
@@ -1299,7 +1301,7 @@
    "curated": false,
    "score": 87,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:inmobi:8156285",
@@ -1314,7 +1316,7 @@
    "curated": false,
    "score": 87,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:38",
@@ -1331,7 +1333,7 @@
    "note": "#38 · Apply now · Live (checked 6 Dec)",
    "score": 87,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:mongodb:8107301",
@@ -1346,7 +1348,7 @@
    "curated": false,
    "score": 87,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:netomi:fd6df307-38b8-4f0d-81e9-392216edcaa2",
@@ -1361,7 +1363,7 @@
    "curated": false,
    "score": 87,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:37",
@@ -1378,7 +1380,7 @@
    "note": "#37 · Apply now · To verify",
    "score": 87,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:10",
@@ -1395,7 +1397,7 @@
    "note": "#10 · Stretch · To verify",
    "score": 87,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:7",
@@ -1412,7 +1414,7 @@
    "note": "#7 · Check · To verify",
    "score": 85,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10620789",
@@ -1427,7 +1429,7 @@
    "curated": false,
    "score": 85,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10598888",
@@ -1474,7 +1476,8 @@
    "curated": false,
    "score": 85,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T02:19:41+00:00",
+   "closed_on": "2026-12-22"
   },
   {
    "id": "amazon:amazon:10605597",
@@ -1505,7 +1508,7 @@
    "curated": false,
    "score": 85,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10609147",
@@ -1520,7 +1523,7 @@
    "curated": false,
    "score": 85,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10598889",
@@ -1569,7 +1572,7 @@
    "note": "#19 · Apply now · To verify",
    "score": 85,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:6",
@@ -1586,7 +1589,7 @@
    "note": "#6 · Check · To verify",
    "score": 85,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:21",
@@ -1603,7 +1606,7 @@
    "note": "#21 · Check · To verify",
    "score": 85,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:cred:913a6616-78c9-4ca3-8c92-67ddea8a80df",
@@ -1618,7 +1621,7 @@
    "curated": false,
    "score": 85,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:22",
@@ -1635,7 +1638,7 @@
    "note": "#22 · Check · To verify",
    "score": 85,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8878948002",
@@ -1650,7 +1653,7 @@
    "curated": false,
    "score": 85,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8878949002",
@@ -1665,7 +1668,7 @@
    "curated": false,
    "score": 85,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8876613002",
@@ -1680,7 +1683,7 @@
    "curated": false,
    "score": 85,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:14",
@@ -1697,7 +1700,7 @@
    "note": "#14 · Safety · To verify",
    "score": 85,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:23",
@@ -1714,7 +1717,7 @@
    "note": "#23 · Check · To verify",
    "score": 85,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:mongodb:8153131",
@@ -1729,7 +1732,7 @@
    "curated": false,
    "score": 85,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:mongodb:8153125",
@@ -1744,7 +1747,7 @@
    "curated": false,
    "score": 85,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:24",
@@ -1761,7 +1764,7 @@
    "note": "#24 · Check · To verify",
    "score": 85,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:paytm:7e33e30e-af1e-4f21-ae0c-b91881731bb7",
@@ -1776,7 +1779,7 @@
    "curated": false,
    "score": 85,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:9",
@@ -1793,7 +1796,7 @@
    "note": "#9 · Stretch · Open",
    "score": 85,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:20",
@@ -1810,7 +1813,7 @@
    "note": "#20 · Apply now · To verify",
    "score": 85,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:stripe:8209970",
@@ -1825,7 +1828,7 @@
    "curated": false,
    "score": 85,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:2",
@@ -1842,7 +1845,7 @@
    "note": "#2 · Apply now · To verify",
    "score": 85,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:13",
@@ -1859,7 +1862,7 @@
    "note": "#13 · Safety · To verify",
    "score": 85,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:42",
@@ -1876,7 +1879,7 @@
    "note": "#42 · Check · Live (checked 6 Dec)",
    "score": 81,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:18",
@@ -1893,7 +1896,7 @@
    "note": "#18 · Apply now · To verify",
    "score": 81,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10615575",
@@ -1908,7 +1911,7 @@
    "curated": false,
    "score": 77,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10615118",
@@ -1941,7 +1944,7 @@
    "note": "#5 · Check · To verify",
    "score": 77,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8876680002",
@@ -1956,7 +1959,7 @@
    "curated": false,
    "score": 77,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8657488002",
@@ -1971,7 +1974,7 @@
    "curated": false,
    "score": 77,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:25",
@@ -1988,7 +1991,7 @@
    "note": "#25 · Stretch · To verify",
    "score": 77,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:mongodb:8106099",
@@ -2019,7 +2022,7 @@
    "curated": false,
    "score": 77,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "shortlist:4",
@@ -2036,7 +2039,7 @@
    "note": "#4 · Stretch · To verify",
    "score": 77,
    "first_seen": "2026-12-13T14:22:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8461163002",
@@ -2083,7 +2086,7 @@
    "curated": false,
    "score": 72,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:8406907",
@@ -2098,7 +2101,7 @@
    "curated": false,
    "score": 72,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:8350836",
@@ -2113,7 +2116,7 @@
    "curated": false,
    "score": 72,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:8325834",
@@ -2128,7 +2131,7 @@
    "curated": false,
    "score": 72,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:8189858",
@@ -2143,7 +2146,7 @@
    "curated": false,
    "score": 72,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:supabase:3b5d54ca-741b-45ac-bd3f-31605a0d3541",
@@ -2158,7 +2161,7 @@
    "curated": false,
    "score": 72,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:supabase:0055f731-cffa-4c74-9c00-8abfa579873d",
@@ -2173,7 +2176,7 @@
    "curated": false,
    "score": 72,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:supabase:fb0b563a-e541-43fd-8555-9eb6473aaa11",
@@ -2188,7 +2191,7 @@
    "curated": false,
    "score": 72,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5432575008",
@@ -2427,7 +2430,7 @@
    "curated": false,
    "score": 64,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:8077614",
@@ -2442,7 +2445,7 @@
    "curated": false,
    "score": 64,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:8185549",
@@ -2457,7 +2460,7 @@
    "curated": false,
    "score": 64,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:8042034",
@@ -2472,7 +2475,7 @@
    "curated": false,
    "score": 64,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:8221248",
@@ -2487,7 +2490,7 @@
    "curated": false,
    "score": 64,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:8328562",
@@ -2502,7 +2505,7 @@
    "curated": false,
    "score": 64,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:8476086",
@@ -2517,7 +2520,7 @@
    "curated": false,
    "score": 64,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:8055118",
@@ -2532,7 +2535,7 @@
    "curated": false,
    "score": 62,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:7462801",
@@ -2547,7 +2550,7 @@
    "curated": false,
    "score": 62,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:7572075",
@@ -2562,7 +2565,7 @@
    "curated": false,
    "score": 62,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:8472824",
@@ -2577,7 +2580,7 @@
    "curated": false,
    "score": 62,
    "first_seen": "2026-12-15T22:00:33+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:8473256",
@@ -2592,7 +2595,7 @@
    "curated": false,
    "score": 62,
    "first_seen": "2026-12-15T22:00:33+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:8473213",
@@ -2607,7 +2610,7 @@
    "curated": false,
    "score": 62,
    "first_seen": "2026-12-15T22:00:33+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:supabase:73ddf93b-fe0c-455d-ba27-cdde0d3fb94f",
@@ -2622,7 +2625,7 @@
    "curated": false,
    "score": 62,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10595360",
@@ -3217,6 +3220,21 @@
    "closed_on": "2026-12-18"
   },
   {
+   "id": "greenhouse:anthropic:5509643008",
+   "company": "Anthropic",
+   "title": "Applied AI Architect",
+   "location": "Tokyo, Japan",
+   "region": "abroad",
+   "category": "ai",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008",
+   "posted": "2026-12-15T18:57:52-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 60,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
    "id": "greenhouse:anthropic:5450798008",
    "company": "Anthropic",
    "title": "Applied AI Architect",
@@ -3229,7 +3247,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5476577008",
@@ -3244,22 +3262,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:anthropic:5509643008",
-   "company": "Anthropic",
-   "title": "Applied AI Architect",
-   "location": "Tokyo, Japan",
-   "region": "abroad",
-   "category": "ai",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008",
-   "posted": "2026-12-15T18:57:52-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 60,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5486780008",
@@ -3274,7 +3277,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5471361008",
@@ -3289,7 +3292,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5502942008",
@@ -3304,7 +3307,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5484035008",
@@ -3319,7 +3322,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5192805008",
@@ -3334,22 +3337,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:anthropic:5507449008",
-   "company": "Anthropic",
-   "title": "Applied AI Architect, Cyber",
-   "location": "Seoul, South Korea",
-   "region": "abroad",
-   "category": "ai",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
-   "posted": "2026-12-15T18:57:23-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 60,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5507447008",
@@ -3364,7 +3352,22 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:anthropic:5507449008",
+   "company": "Anthropic",
+   "title": "Applied AI Architect, Cyber",
+   "location": "Seoul, South Korea",
+   "region": "abroad",
+   "category": "ai",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+   "posted": "2026-12-15T18:57:23-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 60,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5515203008",
@@ -3379,7 +3382,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-18T23:50:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5445806008",
@@ -3394,7 +3397,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5473198008",
@@ -3409,7 +3412,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5226862008",
@@ -3424,7 +3427,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5383335008",
@@ -3439,7 +3442,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5345085008",
@@ -3454,22 +3457,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-22T02:19:41+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:anthropic:5390765008",
-   "company": "Anthropic",
-   "title": "Applied AI Architect, Industries",
-   "location": "London, UK",
-   "region": "abroad",
-   "category": "ai",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390765008",
-   "posted": "2026-12-10T15:06:58-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 60,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:4461444008",
@@ -3484,37 +3472,22 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
-   "id": "greenhouse:anthropic:5502013008",
+   "id": "greenhouse:anthropic:5390765008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Industries",
    "location": "London, UK",
    "region": "abroad",
    "category": "ai",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390765008",
    "posted": "2026-12-10T15:06:58-05:00",
    "source": "greenhouse",
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:anthropic:5482967008",
-   "company": "Anthropic",
-   "title": "Applied AI Architect, Industries",
-   "location": "Paris, France",
-   "region": "abroad",
-   "category": "ai",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5482967008",
-   "posted": "2026-12-10T15:06:58-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 60,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5466640008",
@@ -3529,22 +3502,37 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
-   "id": "greenhouse:anthropic:5390778008",
+   "id": "greenhouse:anthropic:5502013008",
    "company": "Anthropic",
-   "title": "Applied AI Architect, Industries ",
-   "location": "Munich, Germany",
+   "title": "Applied AI Architect, Industries",
+   "location": "London, UK",
    "region": "abroad",
    "category": "ai",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390778008",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008",
    "posted": "2026-12-10T15:06:58-05:00",
    "source": "greenhouse",
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:anthropic:5482967008",
+   "company": "Anthropic",
+   "title": "Applied AI Architect, Industries",
+   "location": "Paris, France",
+   "region": "abroad",
+   "category": "ai",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5482967008",
+   "posted": "2026-12-10T15:06:58-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 60,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5390770008",
@@ -3559,7 +3547,22 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:anthropic:5390778008",
+   "company": "Anthropic",
+   "title": "Applied AI Architect, Industries ",
+   "location": "Munich, Germany",
+   "region": "abroad",
+   "category": "ai",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390778008",
+   "posted": "2026-12-10T15:06:58-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 60,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5426933008",
@@ -3574,7 +3577,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5472677008",
@@ -3589,7 +3592,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5432583008",
@@ -3604,7 +3607,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5300430008",
@@ -3619,7 +3622,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5382518008",
@@ -3634,7 +3637,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5455627008",
@@ -3649,7 +3652,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5460211008",
@@ -3664,7 +3667,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5515594008",
@@ -3679,7 +3682,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-22T02:19:41+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5455618008",
@@ -3694,22 +3697,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:anthropic:5406982008",
-   "company": "Anthropic",
-   "title": "Applied AI Architect, Startups",
-   "location": "San Francisco, CA | New York City, NY",
-   "region": "abroad",
-   "category": "ai",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5406982008",
-   "posted": "2026-12-10T15:06:58-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 60,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5432573008",
@@ -3724,7 +3712,22 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:anthropic:5406982008",
+   "company": "Anthropic",
+   "title": "Applied AI Architect, Startups",
+   "location": "San Francisco, CA | New York City, NY",
+   "region": "abroad",
+   "category": "ai",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5406982008",
+   "posted": "2026-12-10T15:06:58-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 60,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5409008008",
@@ -3739,7 +3742,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5491480008",
@@ -3754,7 +3757,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5507943008",
@@ -3769,7 +3772,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5507949008",
@@ -3784,7 +3787,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5432554008",
@@ -3799,7 +3802,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5439499008",
@@ -3814,7 +3817,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5445760008",
@@ -3845,7 +3848,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5483945008",
@@ -3860,7 +3863,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5390754008",
@@ -3875,7 +3878,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5057647008",
@@ -3890,7 +3893,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5445410008",
@@ -3905,7 +3908,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5454673008",
@@ -3920,7 +3923,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5390811008",
@@ -3935,7 +3938,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5468939008",
@@ -3950,7 +3953,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:4949336008",
@@ -3965,7 +3968,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5364804008",
@@ -3980,22 +3983,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:anthropic:5198108008",
-   "company": "Anthropic",
-   "title": "Research Engineer, Machine Learning (RL Velocity)",
-   "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | New York City, NY",
-   "region": "abroad",
-   "category": "ai",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198108008",
-   "posted": "2026-12-10T15:06:58-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 60,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5198074008",
@@ -4010,7 +3998,22 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:anthropic:5198108008",
+   "company": "Anthropic",
+   "title": "Research Engineer, Machine Learning (RL Velocity)",
+   "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | New York City, NY",
+   "region": "abroad",
+   "category": "ai",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198108008",
+   "posted": "2026-12-10T15:06:58-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 60,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5115935008",
@@ -4025,7 +4028,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:4613568008",
@@ -4040,7 +4043,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:gitlab:8704363002",
@@ -4087,7 +4090,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:gitlab:8698330002",
@@ -4102,7 +4105,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:gitlab:8973357002",
@@ -4117,7 +4120,7 @@
    "curated": false,
    "score": 60,
    "first_seen": "2026-12-18T23:50:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4534631005",
@@ -4404,67 +4407,7 @@
    "curated": false,
    "score": 54,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:cloudflare:8206674",
-   "company": "Cloudflare",
-   "title": "Senior Forward Deployed Engineer",
-   "location": "Hybrid",
-   "region": "remote",
-   "category": "fde",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8206674?gh_jid=8206674",
-   "posted": "2026-12-04T14:24:15-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 54,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:cloudflare:8385867",
-   "company": "Cloudflare",
-   "title": "Senior Forward Deployed Engineer",
-   "location": "Hybrid",
-   "region": "remote",
-   "category": "fde",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8385867?gh_jid=8385867",
-   "posted": "2026-12-04T14:24:15-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 54,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:cloudflare:8265704",
-   "company": "Cloudflare",
-   "title": "Senior Forward Deployed Engineer",
-   "location": "Hybrid",
-   "region": "remote",
-   "category": "fde",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8265704?gh_jid=8265704",
-   "posted": "2026-12-04T14:24:15-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 54,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:cloudflare:8173707",
-   "company": "Cloudflare",
-   "title": "Senior Forward Deployed Engineer",
-   "location": "Hybrid",
-   "region": "remote",
-   "category": "fde",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8173707?gh_jid=8173707",
-   "posted": "2026-12-04T14:24:15-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 54,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:8476869",
@@ -4479,7 +4422,67 @@
    "curated": false,
    "score": 54,
    "first_seen": "2026-12-15T22:00:33+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:cloudflare:8385867",
+   "company": "Cloudflare",
+   "title": "Senior Forward Deployed Engineer",
+   "location": "Hybrid",
+   "region": "remote",
+   "category": "fde",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8385867?gh_jid=8385867",
+   "posted": "2026-12-04T14:24:15-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 54,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:cloudflare:8206674",
+   "company": "Cloudflare",
+   "title": "Senior Forward Deployed Engineer",
+   "location": "Hybrid",
+   "region": "remote",
+   "category": "fde",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8206674?gh_jid=8206674",
+   "posted": "2026-12-04T14:24:15-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 54,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:cloudflare:8173707",
+   "company": "Cloudflare",
+   "title": "Senior Forward Deployed Engineer",
+   "location": "Hybrid",
+   "region": "remote",
+   "category": "fde",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8173707?gh_jid=8173707",
+   "posted": "2026-12-04T14:24:15-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 54,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:cloudflare:8265704",
+   "company": "Cloudflare",
+   "title": "Senior Forward Deployed Engineer",
+   "location": "Hybrid",
+   "region": "remote",
+   "category": "fde",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8265704?gh_jid=8265704",
+   "posted": "2026-12-04T14:24:15-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 54,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:8256332",
@@ -4494,7 +4497,7 @@
    "curated": false,
    "score": 54,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8910846002",
@@ -4513,19 +4516,19 @@
    "closed_on": "2026-12-16"
   },
   {
-   "id": "greenhouse:elastic:8346198",
+   "id": "greenhouse:elastic:8446124",
    "company": "Elastic",
    "title": "Software Engineer II - AI Observability ",
-   "location": "Spain",
+   "location": "Portugal",
    "region": "abroad",
    "category": "ai",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198",
-   "posted": "2026-12-16T03:59:27-05:00",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124",
+   "posted": "2026-12-16T03:59:41-05:00",
    "source": "greenhouse",
    "curated": false,
    "score": 54,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:elastic:8446123",
@@ -4540,22 +4543,22 @@
    "curated": false,
    "score": 54,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
-   "id": "greenhouse:elastic:8446124",
+   "id": "greenhouse:elastic:8346198",
    "company": "Elastic",
    "title": "Software Engineer II - AI Observability ",
-   "location": "Portugal",
+   "location": "Spain",
    "region": "abroad",
    "category": "ai",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124",
-   "posted": "2026-12-16T03:59:41-05:00",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198",
+   "posted": "2026-12-16T03:59:27-05:00",
    "source": "greenhouse",
    "curated": false,
    "score": 54,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:notion:85947779-6b87-466a-98bc-30a640448c28",
@@ -4570,7 +4573,7 @@
    "curated": false,
    "score": 54,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:pinterest:7473497",
@@ -4585,7 +4588,7 @@
    "curated": false,
    "score": 54,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:pinterest:7697137",
@@ -4600,7 +4603,7 @@
    "curated": false,
    "score": 54,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10596598",
@@ -5127,7 +5130,7 @@
    "curated": false,
    "score": 52,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:gitlab:8988355002",
@@ -5142,7 +5145,7 @@
    "curated": false,
    "score": 52,
    "first_seen": "2026-12-17T19:16:36+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:airbnb:7826337",
@@ -5157,7 +5160,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:airbnb:7716341",
@@ -5172,7 +5175,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10627022",
@@ -5267,52 +5270,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:anthropic:5423029008",
-   "company": "Anthropic",
-   "title": "Forward Deployed Engineer",
-   "location": "London, UK",
-   "region": "abroad",
-   "category": "fde",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5423029008",
-   "posted": "2026-12-10T15:06:58-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 50,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:anthropic:5302966008",
-   "company": "Anthropic",
-   "title": "Forward Deployed Engineer",
-   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
-   "region": "abroad",
-   "category": "fde",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5302966008",
-   "posted": "2026-12-10T15:06:58-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 50,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:anthropic:5391016008",
-   "company": "Anthropic",
-   "title": "Forward Deployed Engineer",
-   "location": "Munich, Germany",
-   "region": "abroad",
-   "category": "fde",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391016008",
-   "posted": "2026-12-10T15:06:58-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 50,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5391021008",
@@ -5327,7 +5285,52 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:anthropic:5391016008",
+   "company": "Anthropic",
+   "title": "Forward Deployed Engineer",
+   "location": "Munich, Germany",
+   "region": "abroad",
+   "category": "fde",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391016008",
+   "posted": "2026-12-10T15:06:58-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 50,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:anthropic:5302966008",
+   "company": "Anthropic",
+   "title": "Forward Deployed Engineer",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+   "region": "abroad",
+   "category": "fde",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5302966008",
+   "posted": "2026-12-10T15:06:58-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 50,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:anthropic:5423029008",
+   "company": "Anthropic",
+   "title": "Forward Deployed Engineer",
+   "location": "London, UK",
+   "region": "abroad",
+   "category": "fde",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5423029008",
+   "posted": "2026-12-10T15:06:58-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 50,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:anthropic:5462966008",
@@ -5342,7 +5345,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:8312256",
@@ -5357,7 +5360,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:8264687",
@@ -5372,7 +5375,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:cohere:6feace09-9785-4f66-92e7-a310dd513cb0",
@@ -5387,7 +5390,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:cohere:2a9a9b65-4f1b-4387-aa7f-d58c78e738c4",
@@ -5402,7 +5405,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:cohere:8f60b8e2-55b9-4258-a4cc-813273161f97",
@@ -5417,7 +5420,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:coinbase:8031260",
@@ -5432,7 +5435,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8829033002",
@@ -5447,7 +5450,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8546367002",
@@ -5478,7 +5481,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8091041002",
@@ -5493,7 +5496,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8717331002",
@@ -5508,7 +5511,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8957103002",
@@ -5523,7 +5526,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8952028002",
@@ -5538,7 +5541,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8692962002",
@@ -5601,7 +5604,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:datadog:6652564",
@@ -5616,7 +5619,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:datadog:6572669",
@@ -5631,7 +5634,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:fivetran:8225825003",
@@ -5646,7 +5649,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:inmobi:8113314",
@@ -5661,7 +5664,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:inmobi:8113312",
@@ -5676,7 +5679,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:inmobi:8114927",
@@ -5691,37 +5694,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:mongodb:8406812",
-   "company": "MongoDB",
-   "title": "Software Engineer 3, Agentic Integrations",
-   "location": "United States",
-   "region": "abroad",
-   "category": "ai",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8406812",
-   "posted": "2026-12-18T10:07:55-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 50,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:mongodb:8406857",
-   "company": "MongoDB",
-   "title": "Software Engineer 3, Agentic Integrations",
-   "location": "Ontario",
-   "region": "abroad",
-   "category": "ai",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8406857",
-   "posted": "2026-12-18T10:07:55-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 50,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:mongodb:8348102",
@@ -5736,7 +5709,37 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:mongodb:8406812",
+   "company": "MongoDB",
+   "title": "Software Engineer 3, Agentic Integrations",
+   "location": "United States",
+   "region": "abroad",
+   "category": "ai",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8406812",
+   "posted": "2026-12-18T10:07:55-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 50,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:mongodb:8406857",
+   "company": "MongoDB",
+   "title": "Software Engineer 3, Agentic Integrations",
+   "location": "Ontario",
+   "region": "abroad",
+   "category": "ai",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8406857",
+   "posted": "2026-12-18T10:07:55-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 50,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:notion:f1c9385c-3be2-4f91-afdf-dadf302b5fe5",
@@ -5751,7 +5754,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-17T23:46:32+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:notion:def3f337-5593-491c-b34d-e0b53f2a5cac",
@@ -5766,7 +5769,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:okta:8469066",
@@ -5781,7 +5784,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:de06790a-7243-4e33-a6f1-e7bd34009588",
@@ -5796,7 +5799,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:d40e865d-d400-4ff6-a0d1-4b621689723a",
@@ -5811,7 +5814,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T23:50:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:b47aae11-78e1-4321-947a-94a2fa3e83b4",
@@ -5826,7 +5829,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:ad06299f-d4e2-4de6-a925-b2e94b3c1d0b",
@@ -5841,7 +5844,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:b8fbe6d1-6363-4366-8484-de32cf4d1410",
@@ -5856,7 +5859,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:e665817a-bf86-4208-8cf3-c1754c28b401",
@@ -5871,7 +5874,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:be87a51f-067f-499c-a4df-97c145946ae6",
@@ -5886,7 +5889,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:5db54c88-2ff4-4a2e-98e2-68439d59e3df",
@@ -5901,7 +5904,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:57cfe1d3-27b6-4761-909c-fec7829e9227",
@@ -5916,7 +5919,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:b46ffd99-f9f2-440c-ac13-448eb7911ad6",
@@ -5931,7 +5934,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:7ad26793-3f0d-4336-91e8-1aaf800cfdae",
@@ -5946,7 +5949,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:97e3df39-8a0b-493d-8cc4-c35e01491516",
@@ -5961,7 +5964,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:28b4adae-e920-4de6-accf-78cb978558fa",
@@ -5976,7 +5979,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:f9c0b8a4-d62f-417d-9650-9cb36dd18ed2",
@@ -5991,7 +5994,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:3a64da1c-bf29-4e52-baa3-a8f35f16ff74",
@@ -6006,7 +6009,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:11aaa7ee-21b6-431f-99b1-42c4b830949e",
@@ -6021,7 +6024,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:98bffd0e-05cf-4748-93f1-b115c84e37b4",
@@ -6036,7 +6039,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:6882c919-600e-43c8-92f9-803d4eb3bcd2",
@@ -6051,7 +6054,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:1baad891-43b8-4e2a-9e6c-f68741e718a4",
@@ -6066,7 +6069,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:c00094f9-e071-4870-afec-104beb3ce499",
@@ -6081,7 +6084,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:557dd2ec-db6c-49b1-a0aa-193007ebd5b6",
@@ -6096,7 +6099,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:b31c12f3-ec29-4fbe-a22e-6c683303764c",
@@ -6111,7 +6114,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:36fdedc4-7ffc-44b4-bac7-71cc194e4c35",
@@ -6126,7 +6129,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:f9818cd7-66b3-4d68-a354-868ea1ce976e",
@@ -6141,7 +6144,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:c8eda1e9-10f9-4fc8-b88a-042ea6751d5b",
@@ -6156,7 +6159,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:0916f210-e851-493c-b8ec-51cf00152be1",
@@ -6171,7 +6174,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:98a36c10-3497-4955-9cc0-a6f211e4dc1b",
@@ -6186,7 +6189,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:83730f3e-3a96-476e-afb0-15f1f045ab03",
@@ -6201,7 +6204,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:04435c05-7a05-4802-894d-c173327fbac8",
@@ -6216,7 +6219,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:8acfba11-707e-4d8e-a860-88643fae24ba",
@@ -6231,7 +6234,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:4762783e-61e1-4d36-af1d-8dee3c5f70e2",
@@ -6246,7 +6249,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:3254f6a7-6353-4a77-beec-f37b832c99ae",
@@ -6261,7 +6264,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:5c3a17db-62f1-4145-93b0-2f207d4d4af8",
@@ -6276,7 +6279,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:577e6673-0a4a-491b-9a0d-facbdd3bdf3c",
@@ -6291,7 +6294,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:29f15e50-1611-4256-afad-03b7df0b7aa7",
@@ -6306,7 +6309,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:1328e781-c66c-4f71-8eb0-6c684273833b",
@@ -6321,7 +6324,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:be7b1bf5-37ab-40f7-9ec1-e9732244f12a",
@@ -6336,7 +6339,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:0ed5f6c7-3977-4da9-9961-202fe76de456",
@@ -6351,7 +6354,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:7be58f3a-6005-42ed-86fa-77773ebfb294",
@@ -6366,7 +6369,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:d039c0ef-ab36-4d40-bc5e-5c70295b2eb7",
@@ -6381,7 +6384,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:112e34f2-45da-4a08-adf4-cc29398938df",
@@ -6396,7 +6399,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:01091aed-427d-4e10-8cdb-fb500cf55bb9",
@@ -6411,7 +6414,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:485cda77-5d8f-4aaa-bca5-916b011477e6",
@@ -6426,7 +6429,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:0cbc002e-bd6e-4aa3-9dbc-ed7fe59511ea",
@@ -6441,7 +6444,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:1af2996f-046c-466f-bf35-4b13da116af4",
@@ -6456,7 +6459,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:f568de05-d557-4e70-aa12-256c637c7ef5",
@@ -6471,7 +6474,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:ca9e0aeb-6df1-4b73-8ec0-2e9e124712f1",
@@ -6486,7 +6489,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:9bd42fb4-5017-410e-bb3f-7b1e4636cdfb",
@@ -6501,7 +6504,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T23:50:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:c1a28411-266b-487b-8ef3-03efb254fc36",
@@ -6516,7 +6519,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:71e7252f-abb1-4b74-8e69-318413042357",
@@ -6531,7 +6534,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:a49dc6f5-752e-4c4b-9e48-1e73d6981220",
@@ -6546,7 +6549,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:eacbd123-83fb-42c6-a5d5-e914b8e135b8",
@@ -6561,7 +6564,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:0e20ba5f-3920-45fc-ad9c-f5cfcc1ee53e",
@@ -6576,7 +6579,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:502fcf97-75b2-4e54-9957-a29cee8eb1ca",
@@ -6591,7 +6594,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:5dce6671-9aa8-4c49-b263-b175a2a927f8",
@@ -6606,7 +6609,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:a984559b-a1b7-49d3-9610-8f9b84fac656",
@@ -6621,7 +6624,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:d2b97783-e212-4914-beda-5646c14581e1",
@@ -6636,7 +6639,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:92762061-bc95-4569-b55e-8e019ec09018",
@@ -6651,7 +6654,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:92427d56-1621-4662-b71e-c1166f51e5ed",
@@ -6666,7 +6669,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:b8e2e1ba-90b6-4d59-a145-69a3f9f6808a",
@@ -6681,7 +6684,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:537d8432-d351-4bc8-9243-d9c7a47e707c",
@@ -6696,7 +6699,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:fd8dadd2-64c9-4465-8868-dc32cdc8271d",
@@ -6711,7 +6714,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:2ff4d4f2-2794-487c-ae9e-2e8119229a99",
@@ -6726,7 +6729,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:402b4466-0318-4e4e-ae0e-16c12dc4d982",
@@ -6741,7 +6744,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:73875295-889e-4373-b20f-654e85c66ba4",
@@ -6756,7 +6759,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:e47f0627-6aef-49b0-beea-f46cb6cc07ad",
@@ -6787,7 +6790,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:0ca02747-5c97-432b-95c5-4b9099bce992",
@@ -6802,7 +6805,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:5acf4854-1d42-40ca-bff8-4f6f04cdce68",
@@ -6817,7 +6820,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:9d4d2727-27f3-4a63-857c-a96466130645",
@@ -6832,7 +6835,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:70042d81-4db6-4c5c-bdb2-76c133ee2917",
@@ -6847,7 +6850,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T23:50:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:a01fc9ed-de08-4326-9206-4ee3f08000dc",
@@ -6862,7 +6865,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:80f9f564-d789-47bc-91c3-3babf5a1a33d",
@@ -6877,7 +6880,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:bbad4315-1f13-4b2f-b595-cf1287274f2f",
@@ -6892,7 +6895,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:552396f4-dc83-43de-9230-6301e5f461bd",
@@ -6907,7 +6910,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:e808f3eb-f1bc-42ed-bf0c-12e339cabc92",
@@ -6922,7 +6925,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:9635775d-18fa-47bb-9ede-9a4137618de0",
@@ -6937,7 +6940,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:9a57d693-24ad-4457-a408-50617551ea5e",
@@ -6952,7 +6955,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:edfaa3d2-3434-4e51-af74-3945d63ad871",
@@ -6967,7 +6970,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:7243bdb7-7f75-4dff-a10f-18bd7296f632",
@@ -6982,7 +6985,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:bd2b8228-bb0f-42e0-94bd-c853cdd56140",
@@ -6997,7 +7000,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:9248eab6-74e0-4940-98eb-ca09b17da532",
@@ -7012,7 +7015,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:56d541d3-02b5-44d8-b40b-4df72cdd0405",
@@ -7027,7 +7030,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:a5dd77a2-9ab1-4165-98aa-c7bb0260985b",
@@ -7042,7 +7045,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:7613aca3-9dd8-41cd-b114-06ef4de967a9",
@@ -7057,7 +7060,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:348ac6bf-a5c3-43d1-a14a-5f1a3c8d90fa",
@@ -7072,7 +7075,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:5a99fe16-1bda-4313-ace2-a11ea6e58f0c",
@@ -7103,7 +7106,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-15T22:00:33+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:ed33f634-71ca-47d4-89c0-9bb1eaea1878",
@@ -7118,7 +7121,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-15T22:00:33+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
@@ -7133,7 +7136,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:ca222ecd-b659-4e3e-aee5-d85655c7bbc8",
@@ -7148,7 +7151,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:67110929-adea-41c3-851a-8882e222d9e4",
@@ -7163,7 +7166,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:pinterest:6121450",
@@ -7178,7 +7181,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:pinterest:6121543",
@@ -7193,7 +7196,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:samsara:8024110",
@@ -7208,22 +7211,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:samsara:8430056",
-   "company": "Samsara",
-   "title": "Applied Scientist, Safety AI",
-   "location": "Remote - DC; Remote - NYC; Remote - SF Bay Area; Remote - US",
-   "region": "abroad",
-   "category": "ai",
-   "url": "https://www.samsara.com/company/careers/roles/8430056?gh_jid=8430056",
-   "posted": "2026-12-16T12:26:51-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 50,
-   "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:samsara:8478587",
@@ -7238,7 +7226,22 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:samsara:8430056",
+   "company": "Samsara",
+   "title": "Applied Scientist, Safety AI",
+   "location": "Remote - DC; Remote - NYC; Remote - SF Bay Area; Remote - US",
+   "region": "abroad",
+   "category": "ai",
+   "url": "https://www.samsara.com/company/careers/roles/8430056?gh_jid=8430056",
+   "posted": "2026-12-16T12:26:51-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 50,
+   "first_seen": "2026-12-18T06:46:20+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:samsara:7858719",
@@ -7253,7 +7256,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4751059005",
@@ -7268,7 +7271,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4720573005",
@@ -7283,7 +7286,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4665557005",
@@ -7298,7 +7301,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4631848005",
@@ -7313,7 +7316,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4728014005",
@@ -7328,7 +7331,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4528009005",
@@ -7343,7 +7346,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4675684005",
@@ -7358,7 +7361,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4725133005",
@@ -7373,7 +7376,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4513943005",
@@ -7388,7 +7391,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4363623005",
@@ -7403,7 +7406,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:stripe:8144196",
@@ -7418,7 +7421,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:stripe:8430938",
@@ -7449,7 +7452,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:stripe:8338845",
@@ -7464,7 +7467,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:supabase:282d1dfb-b162-4ce4-a938-c4b2173230e0",
@@ -7479,7 +7482,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:twilio:8405831",
@@ -7494,7 +7497,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:twilio:8476922",
@@ -7509,7 +7512,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:twilio:8476926",
@@ -7524,7 +7527,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:samsara:8387609",
@@ -7539,7 +7542,7 @@
    "curated": false,
    "score": 46,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8686204002",
@@ -7554,7 +7557,7 @@
    "curated": false,
    "score": 44,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:pinterest:8213988",
@@ -7569,7 +7572,7 @@
    "curated": false,
    "score": 44,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:airbnb:7975743",
@@ -7584,7 +7587,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:airbnb:8411254",
@@ -7599,7 +7602,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:airbnb:8065789",
@@ -7614,7 +7617,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:airbnb:8351417",
@@ -7629,7 +7632,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:airbnb:8232153",
@@ -7644,7 +7647,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "amazon:amazon:10620332",
@@ -7739,7 +7742,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:8262000",
@@ -7754,7 +7757,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:7560174",
@@ -7769,7 +7772,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:cloudflare:7764827",
@@ -7784,7 +7787,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:coinbase:8347602",
@@ -7799,7 +7802,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:coinbase:8292793",
@@ -7814,37 +7817,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:databricks:8892965002",
-   "company": "Databricks",
-   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "region": "abroad",
-   "category": "ai",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
-   "posted": "2026-12-21T03:47:42-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 42,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:databricks:8892970002",
-   "company": "Databricks",
-   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - France",
-   "region": "abroad",
-   "category": "ai",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002",
-   "posted": "2026-12-21T03:47:42-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 42,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8403943002",
@@ -7859,22 +7832,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:databricks:8892968002",
-   "company": "Databricks",
-   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Sweden",
-   "region": "abroad",
-   "category": "ai",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
-   "posted": "2026-12-21T03:47:42-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 42,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8892971002",
@@ -7889,7 +7847,52 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:databricks:8892970002",
+   "company": "Databricks",
+   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+   "location": "Remote - France",
+   "region": "abroad",
+   "category": "ai",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002",
+   "posted": "2026-12-21T03:47:42-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 42,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:databricks:8892968002",
+   "company": "Databricks",
+   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+   "location": "Remote - Sweden",
+   "region": "abroad",
+   "category": "ai",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
+   "posted": "2026-12-21T03:47:42-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 42,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:databricks:8892965002",
+   "company": "Databricks",
+   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+   "location": "Amsterdam, Netherlands",
+   "region": "abroad",
+   "category": "ai",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "posted": "2026-12-21T03:47:42-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 42,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8635216002",
@@ -7904,7 +7907,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-16T13:41:42+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8220814002",
@@ -7919,7 +7922,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8977871002",
@@ -7934,7 +7937,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8807063002",
@@ -8173,7 +8176,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8762362002",
@@ -8188,7 +8191,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8784103002",
@@ -8203,7 +8206,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8982504002",
@@ -8218,7 +8221,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:datadog:8365206",
@@ -8233,7 +8236,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:datadog:8364908",
@@ -8248,7 +8251,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:elastic:8486320",
@@ -8263,7 +8266,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-22T02:19:41+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:elastic:8468926",
@@ -8278,7 +8281,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:elastic:8494028",
@@ -8293,7 +8296,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:inmobi:7253268",
@@ -8324,7 +8327,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:mongodb:8456801",
@@ -8339,7 +8342,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:mongodb:8446335",
@@ -8354,7 +8357,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-17T08:46:00+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:pinterest:6121464",
@@ -8369,7 +8372,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:pinterest:6121551",
@@ -8384,7 +8387,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:pinterest:5691478",
@@ -8399,7 +8402,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:samsara:8498750",
@@ -8414,7 +8417,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:samsara:8430045",
@@ -8429,7 +8432,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:samsara:8052685",
@@ -8444,7 +8447,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4751081005",
@@ -8459,7 +8462,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4751149005",
@@ -8474,7 +8477,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4720478005",
@@ -8489,7 +8492,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4599700005",
@@ -8504,7 +8507,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4732798005",
@@ -8519,7 +8522,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4758377005",
@@ -8534,7 +8537,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:twilio:8400397",
@@ -8549,7 +8552,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-22T02:19:41+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:twilio:8396149",
@@ -8564,7 +8567,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:cohere:1fa01a03-9253-4f62-8f10-0fe368b38cb9",
@@ -8579,7 +8582,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:cohere:75c0032c-7200-48bf-9d6d-355880dd93d9",
@@ -8594,7 +8597,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:cohere:2d256112-b336-4539-8133-a0bf7f6698f0",
@@ -8609,7 +8612,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:cohere:031c2335-db85-4265-8a88-a54b911be36a",
@@ -8624,7 +8627,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:cohere:691982e3-9357-42e4-b4c3-a65cae906935",
@@ -8639,7 +8642,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:cohere:5fbbddd8-3eb1-484e-8bf5-9c2a3f42606d",
@@ -8654,7 +8657,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-22T02:19:41+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:cohere:8df498e9-aba8-487f-80ba-362b492bad09",
@@ -8669,7 +8672,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:cohere:be48aafc-9610-4ebd-8414-a0722a3cd59a",
@@ -8684,7 +8687,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:cohere:291e5dee-dcda-49e6-a1b6-dae0d48f80af",
@@ -8699,7 +8702,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:cohere:52a2b83b-7537-4e88-af7b-e4e9630a96e0",
@@ -8714,7 +8717,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:cohere:556467eb-3dc8-46e2-b015-277872210997",
@@ -8729,7 +8732,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:cohere:6aa3cb2b-ee8b-4c92-b505-3a7509f80d7f",
@@ -8744,7 +8747,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:coinbase:8447396",
@@ -8759,7 +8762,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:coinbase:8072932",
@@ -8774,7 +8777,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:composio:77d7d63d-6c3a-4b70-8d38-192f760438df",
@@ -8789,7 +8792,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8930374002",
@@ -8804,7 +8807,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8574655002",
@@ -8819,7 +8822,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8410762002",
@@ -8834,7 +8837,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-15T22:00:33+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8931449002",
@@ -8849,7 +8852,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8927179002",
@@ -8864,7 +8867,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8929894002",
@@ -8879,7 +8882,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8930378002",
@@ -8894,7 +8897,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8930381002",
@@ -8909,7 +8912,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8922947002",
@@ -8924,52 +8927,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:databricks:8934111002",
-   "company": "Databricks",
-   "title": "Forward Deployed Engineer",
-   "location": "Remote - Brazil; Sao Paulo, Brazil",
-   "region": "abroad",
-   "category": "fde",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8934111002",
-   "posted": "2026-12-21T04:37:39-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 40,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:databricks:8969769002",
-   "company": "Databricks",
-   "title": "Forward Deployed Engineer",
-   "location": "London, United Kingdom",
-   "region": "abroad",
-   "category": "fde",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969769002",
-   "posted": "2026-12-21T04:44:07-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 40,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:databricks:8540455002",
-   "company": "Databricks",
-   "title": "Forward Deployed Engineer",
-   "location": "Seoul, South Korea",
-   "region": "abroad",
-   "category": "fde",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8540455002",
-   "posted": "2026-12-21T03:51:46-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 40,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8984921002",
@@ -8984,7 +8942,52 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-16T13:41:42+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:databricks:8540455002",
+   "company": "Databricks",
+   "title": "Forward Deployed Engineer",
+   "location": "Seoul, South Korea",
+   "region": "abroad",
+   "category": "fde",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8540455002",
+   "posted": "2026-12-21T03:51:46-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 40,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:databricks:8969769002",
+   "company": "Databricks",
+   "title": "Forward Deployed Engineer",
+   "location": "London, United Kingdom",
+   "region": "abroad",
+   "category": "fde",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969769002",
+   "posted": "2026-12-21T04:44:07-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 40,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:databricks:8934111002",
+   "company": "Databricks",
+   "title": "Forward Deployed Engineer",
+   "location": "Remote - Brazil; Sao Paulo, Brazil",
+   "region": "abroad",
+   "category": "fde",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8934111002",
+   "posted": "2026-12-21T04:37:39-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 40,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8611108002",
@@ -8999,7 +9002,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8741922002",
@@ -9014,7 +9017,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8439047002",
@@ -9029,7 +9032,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8462016002",
@@ -9044,7 +9047,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8980152002",
@@ -9059,7 +9062,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-15T22:00:33+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8980150002",
@@ -9074,7 +9077,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-15T22:00:33+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8870159002",
@@ -9089,7 +9092,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8694082002",
@@ -9120,7 +9123,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:elastic:8244449",
@@ -9151,7 +9154,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:notion:73a71747-28d3-4dda-a718-77336056e687",
@@ -9166,7 +9169,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:notion:9a849c30-11ad-44ad-86e5-ecb7cc4b7934",
@@ -9181,7 +9184,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:notion:77861b77-9493-4869-bbaf-eaa11477a251",
@@ -9196,7 +9199,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:notion:3e988191-692b-48b7-969f-61c000c1636e",
@@ -9211,7 +9214,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:notion:8cb74a17-1685-4f92-8314-6ef6264b5085",
@@ -9226,7 +9229,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:notion:31c2d810-ddb3-40f6-b883-c1c7f999ac69",
@@ -9241,7 +9244,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:notion:7a044182-7787-47cd-b8eb-18ebf5642ed4",
@@ -9256,7 +9259,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:notion:4bc0802c-b5e0-411c-be01-daaea2bc3ae0",
@@ -9271,7 +9274,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:notion:10437426-14c8-4c45-8075-67959ce80393",
@@ -9286,7 +9289,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:fc5bbc77-a30c-4e7a-9acc-8a2e748545b4",
@@ -9301,7 +9304,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:e9551d67-d247-483f-8e5b-1d6002ce9f3a",
@@ -9316,7 +9319,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-15T22:00:33+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:2796d32a-9f7c-4008-a2c5-50dd53b0f2fe",
@@ -9331,7 +9334,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:c25fd30e-056e-4a26-af80-7ea1074fc56e",
@@ -9346,7 +9349,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:6fd4c9f4-2599-4017-aed6-de901c9b1a62",
@@ -9361,7 +9364,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:7472e486-0aa6-4f9d-86da-2105a42b2dce",
@@ -9376,7 +9379,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:9471b38b-f65c-4a01-9626-bd33fca90f1d",
@@ -9391,7 +9394,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:967f94aa-1706-4dba-ac89-bfbc2c38b688",
@@ -9406,7 +9409,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:7f4c5eef-37f9-4454-a1fb-ef1e66b075d9",
@@ -9421,7 +9424,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:83b21911-d467-44ab-af3b-c0b898488ab4",
@@ -9436,7 +9439,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:9c1aa1f3-b4d0-48fa-814b-37d36ad0ad2e",
@@ -9451,7 +9454,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:a84e6109-142f-45ae-80e1-05811732cca1",
@@ -9466,7 +9469,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:77a73c98-cdc9-4cc2-9cf8-ec49ef952856",
@@ -9481,7 +9484,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:c90cfa58-7513-4998-a1ce-f6168dd8fc95",
@@ -9496,7 +9499,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:d2ab1c9b-5c0c-4b43-a7c3-c9301854c023",
@@ -9511,7 +9514,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:a12c3c93-51df-437d-862f-4892367fea32",
@@ -9526,7 +9529,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:218c0b55-53bd-4df6-805d-321a8c2e7db7",
@@ -9541,7 +9544,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:d2389bb3-5c37-46cb-b171-855193b7f149",
@@ -9556,7 +9559,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:e0064896-6918-4b6c-8e85-13f13fecbde8",
@@ -9571,7 +9574,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:b40efa93-da3c-4593-bc98-03d203cd0488",
@@ -9586,7 +9589,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:cf83e70e-6949-480f-ad97-df0f22cd0283",
@@ -9601,7 +9604,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:7ce64627-b273-48e1-b3bc-ef4be0444706",
@@ -9616,7 +9619,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:14c5d693-7e85-4c26-8ca7-0b6f68fe6ace",
@@ -9631,7 +9634,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:05223b5a-5ff1-4fe7-9f97-4ef7fc68b8ef",
@@ -9646,7 +9649,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:9ddb1bd1-3ee0-4350-88f7-3710057b8c93",
@@ -9661,7 +9664,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:b43339a1-e830-4761-a193-3438f34f9ebb",
@@ -9676,7 +9679,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:4c078f82-93b9-427c-8fd8-95de198884b4",
@@ -9691,7 +9694,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:9e39d642-6c78-4c21-bc86-49b1773c933c",
@@ -9706,7 +9709,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:51b17595-3a70-43be-a333-3a3952303284",
@@ -9721,7 +9724,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:e9d435e1-1b9e-4715-84ce-75f372e5559c",
@@ -9736,7 +9739,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:067788c8-505b-4296-bc05-d5699cb87a1f",
@@ -9751,7 +9754,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:89d61ae8-1ce1-4187-9edd-da8029979e41",
@@ -9766,7 +9769,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:533c0fc9-b773-476d-9f96-a0528efbab0e",
@@ -9781,7 +9784,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:00207abc-49b7-465c-a219-f7c1140f8047",
@@ -9796,7 +9799,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:7b90b83c-ec28-4e65-a235-6675e37b91c3",
@@ -9811,7 +9814,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:db5a708d-1d7a-4aa3-8dd3-0d0423b6b69f",
@@ -9826,7 +9829,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:f763c6b3-5167-4a67-b691-4c3fa2c44156",
@@ -9841,7 +9844,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:1b690123-1766-4e75-a0ef-0f58afa864b4",
@@ -9856,7 +9859,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:6940fc9a-b79c-4935-a90f-1c6a02e54fb1",
@@ -9871,7 +9874,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:fa93a1f8-dc95-40d0-b5ca-f2aebaab0806",
@@ -9886,7 +9889,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:1a53939d-8ffa-4570-b31a-6d0bc53fdb59",
@@ -9901,7 +9904,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:636fc05c-d348-4a06-be51-597cb9e07488",
@@ -9916,7 +9919,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:ff1029bd-bb6d-4d78-a03e-5f9744d0b798",
@@ -9931,7 +9934,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:00c2c97b-8514-4617-9883-e53e486b6dcd",
@@ -9946,7 +9949,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:4cba9c95-d16f-440d-83e7-2352480f689f",
@@ -9961,7 +9964,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:a90eb029-19cc-413c-bd51-b8411053d7d4",
@@ -9976,7 +9979,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:96a0ce26-cf84-4fa8-934b-acc4363620b2",
@@ -9991,7 +9994,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:72e51928-07f0-4be0-aae5-0ae6956a4846",
@@ -10006,7 +10009,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:0fccbe95-2520-4df3-8600-7897656c06a2",
@@ -10021,7 +10024,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:74748e0e-a0bc-4c53-a636-ef14e36d9b5e",
@@ -10036,7 +10039,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:b57f08e9-546c-4b9b-8d21-db0ebbc11363",
@@ -10051,7 +10054,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:cadc0eb2-2703-43e4-8e4f-41edf5b071c6",
@@ -10066,7 +10069,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:689e6869-01bc-40f1-b580-adb33a020065",
@@ -10081,7 +10084,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:22053072-4c22-49c4-8299-28e107ceeb98",
@@ -10096,7 +10099,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:a194220b-684a-4b4e-b918-1f70154b464c",
@@ -10111,7 +10114,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:1bb19522-3936-4adc-9ced-c3df8b5900b9",
@@ -10126,7 +10129,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:5168e8fd-fec1-4fea-b7a1-81bdaea65850",
@@ -10141,7 +10144,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:7ea66860-ae93-4139-9388-b7284cb33f37",
@@ -10156,7 +10159,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:98b81271-9e15-40b7-8dce-0c62f24702f9",
@@ -10171,7 +10174,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:a8eb96f4-e39b-4c0f-b42e-610165b88f34",
@@ -10186,7 +10189,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:bf718bd3-b2ef-451e-8033-cb4d2d9c094b",
@@ -10201,7 +10204,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-17T08:46:00+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:dab396d4-2f14-4796-aac0-0d82883dccf0",
@@ -10216,7 +10219,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:27bf5707-96fa-460e-8a5b-53bc192ca87b",
@@ -10231,7 +10234,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:8f15d728-99cc-4003-9add-928bd72a7f30",
@@ -10246,7 +10249,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:909875b4-1940-41bd-b08d-a269c7235100",
@@ -10261,7 +10264,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:a20e5085-3a36-497e-bf09-11de7f3cb87e",
@@ -10276,7 +10279,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-17T08:46:00+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:491a0133-b580-45c3-9fd4-2314faf82fb9",
@@ -10291,7 +10294,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:34b3a697-6e22-4751-befd-0b7921abbd5f",
@@ -10306,7 +10309,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:8aba5995-653d-4805-96e8-24488e6abf37",
@@ -10321,7 +10324,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:12e94938-55cb-4ad9-9c05-405ebc9ef430",
@@ -10336,7 +10339,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:a39bf84c-6648-4871-bd07-9b882d401c4c",
@@ -10351,7 +10354,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:53fb4c05-f949-4146-a046-5c063c36a628",
@@ -10366,7 +10369,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:3d0d9d92-0321-4459-a17d-fa1a76636a43",
@@ -10381,7 +10384,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:57a3f928-e7d3-4037-8196-b38e2f867152",
@@ -10396,7 +10399,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:289ad049-7b4e-41e3-8a39-146fbeb6fb64",
@@ -10411,7 +10414,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:29630180-0f10-4826-801f-12e226d3c7f1",
@@ -10426,7 +10429,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:5b0f37e6-8569-4a62-9e38-c5a4edc67dcf",
@@ -10441,7 +10444,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:84131e3f-455e-47fc-9c11-898d95f09048",
@@ -10456,7 +10459,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:a2e9ab0f-4dd1-4744-92b9-edc7ae393c58",
@@ -10471,7 +10474,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:ce8ca664-60dc-4f9a-8986-3c96673bcfdf",
@@ -10486,7 +10489,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:d83fac1c-353e-4b77-a586-3276b1090b6e",
@@ -10501,7 +10504,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:e82b696e-a085-4bbf-8bcb-6d2c4f8cf2f7",
@@ -10516,7 +10519,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:be4ab5cb-9caa-4c2a-97b9-c73805fca4fc",
@@ -10531,7 +10534,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:e7100322-be11-40c8-9dba-7a21b7302c08",
@@ -10546,7 +10549,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:13f99633-43b5-4459-8e84-25073f257c18",
@@ -10561,7 +10564,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:2e6b0ac8-83e9-4be5-a3aa-cf319f751728",
@@ -10576,7 +10579,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:341d5cae-a473-4813-9a6c-0f67fcc1b253",
@@ -10591,7 +10594,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:e500bcf3-19d8-4d3c-b340-4d76e4a55b40",
@@ -10606,7 +10609,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:f10a06c2-0589-4b4b-8a4d-04deac23c82d",
@@ -10621,7 +10624,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-19T08:22:28+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:fbca0358-083a-4222-bdbb-3bd729b48382",
@@ -10636,7 +10639,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:b4aa51a2-bc43-4d67-bf55-12db7feefb3a",
@@ -10651,7 +10654,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:cbe90327-3e6e-451c-a54c-1d3cbcef5aeb",
@@ -10666,7 +10669,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:d1ac83d0-e923-42a5-8e6d-58dd0cab25ca",
@@ -10681,7 +10684,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "lever:palantir:66b495eb-aaf9-4bf9-a759-41854534add7",
@@ -10696,7 +10699,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4481921005",
@@ -10711,7 +10714,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4694861005",
@@ -10726,7 +10729,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4751645005",
@@ -10741,7 +10744,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:stripe:7230452",
@@ -10751,12 +10754,12 @@
    "region": "abroad",
    "category": "fde",
    "url": "https://stripe.com/jobs/search?gh_jid=7230452",
-   "posted": "2026-12-15T17:31:41-05:00",
+   "posted": "2026-12-21T12:41:52-05:00",
    "source": "greenhouse",
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:twilio:8494645",
@@ -10771,7 +10774,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:samsara:8039914",
@@ -10786,7 +10789,7 @@
    "curated": false,
    "score": 36,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:coinbase:8180833",
@@ -10801,7 +10804,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:coinbase:8082199",
@@ -10816,7 +10819,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8656202002",
@@ -10831,7 +10834,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8569392002",
@@ -10846,7 +10849,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8927390002",
@@ -10861,7 +10864,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8916552002",
@@ -10876,37 +10879,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:databricks:8987076002",
-   "company": "Databricks",
-   "title": "Sr. Forward Deployed Engineer",
-   "location": "Stockholm, Sweden",
-   "region": "abroad",
-   "category": "fde",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8987076002",
-   "posted": "2026-12-21T04:51:39-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 32,
-   "first_seen": "2026-12-17T08:46:00+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:databricks:8980148002",
-   "company": "Databricks",
-   "title": "Sr. Forward Deployed Engineer",
-   "location": "Toronto, Canada",
-   "region": "abroad",
-   "category": "fde",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980148002",
-   "posted": "2026-12-21T04:49:57-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 32,
-   "first_seen": "2026-12-18T23:50:03+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8514430002",
@@ -10921,97 +10894,37 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
-   "id": "greenhouse:databricks:8592928002",
+   "id": "greenhouse:databricks:8980148002",
    "company": "Databricks",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "location": "Dallas, Texas",
+   "title": "Sr. Forward Deployed Engineer",
+   "location": "Toronto, Canada",
    "region": "abroad",
    "category": "fde",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592928002",
-   "posted": "2026-12-21T03:49:18-05:00",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980148002",
+   "posted": "2026-12-21T04:49:57-05:00",
    "source": "greenhouse",
    "curated": false,
    "score": 32,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "first_seen": "2026-12-18T23:50:03+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
-   "id": "greenhouse:databricks:8592942002",
+   "id": "greenhouse:databricks:8987076002",
    "company": "Databricks",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "location": "New York City, New York",
+   "title": "Sr. Forward Deployed Engineer",
+   "location": "Stockholm, Sweden",
    "region": "abroad",
    "category": "fde",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592942002",
-   "posted": "2026-12-21T03:49:18-05:00",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8987076002",
+   "posted": "2026-12-21T04:51:39-05:00",
    "source": "greenhouse",
    "curated": false,
    "score": 32,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:databricks:8592939002",
-   "company": "Databricks",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "location": "Philadelphia, Pennsylvania",
-   "region": "abroad",
-   "category": "fde",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592939002",
-   "posted": "2026-12-21T03:49:18-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 32,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:databricks:8592938002",
-   "company": "Databricks",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "location": "Chicago, Illinois",
-   "region": "abroad",
-   "category": "fde",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592938002",
-   "posted": "2026-12-21T03:49:18-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 32,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:databricks:8592937002",
-   "company": "Databricks",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "location": "Boston, Massachusetts",
-   "region": "abroad",
-   "category": "fde",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592937002",
-   "posted": "2026-12-21T03:49:18-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 32,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:databricks:8592951002",
-   "company": "Databricks",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "location": "Charlotte, North Carolina",
-   "region": "abroad",
-   "category": "fde",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592951002",
-   "posted": "2026-12-21T03:49:18-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 32,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "first_seen": "2026-12-17T08:46:00+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8592908002",
@@ -11026,22 +10939,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:databricks:8438791002",
-   "company": "Databricks",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "location": "Central - United States",
-   "region": "abroad",
-   "category": "fde",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8438791002",
-   "posted": "2026-12-21T03:49:18-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 32,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8592952002",
@@ -11056,22 +10954,112 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
-   "id": "greenhouse:databricks:8341313002",
+   "id": "greenhouse:databricks:8592951002",
    "company": "Databricks",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Manufacturing",
-   "location": "New York City, New York",
+   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+   "location": "Charlotte, North Carolina",
    "region": "abroad",
    "category": "fde",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8341313002",
-   "posted": "2026-12-21T03:47:07-05:00",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592951002",
+   "posted": "2026-12-21T03:49:18-05:00",
    "source": "greenhouse",
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:databricks:8592942002",
+   "company": "Databricks",
+   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+   "location": "New York City, New York",
+   "region": "abroad",
+   "category": "fde",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592942002",
+   "posted": "2026-12-21T03:49:18-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 32,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:databricks:8592939002",
+   "company": "Databricks",
+   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+   "location": "Philadelphia, Pennsylvania",
+   "region": "abroad",
+   "category": "fde",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592939002",
+   "posted": "2026-12-21T03:49:18-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 32,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:databricks:8592938002",
+   "company": "Databricks",
+   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+   "location": "Chicago, Illinois",
+   "region": "abroad",
+   "category": "fde",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592938002",
+   "posted": "2026-12-21T03:49:18-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 32,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:databricks:8592937002",
+   "company": "Databricks",
+   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+   "location": "Boston, Massachusetts",
+   "region": "abroad",
+   "category": "fde",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592937002",
+   "posted": "2026-12-21T03:49:18-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 32,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:databricks:8592928002",
+   "company": "Databricks",
+   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+   "location": "Dallas, Texas",
+   "region": "abroad",
+   "category": "fde",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592928002",
+   "posted": "2026-12-21T03:49:18-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 32,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:databricks:8438791002",
+   "company": "Databricks",
+   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+   "location": "Central - United States",
+   "region": "abroad",
+   "category": "fde",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8438791002",
+   "posted": "2026-12-21T03:49:18-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 32,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8494154002",
@@ -11086,7 +11074,22 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:databricks:8341313002",
+   "company": "Databricks",
+   "title": "Sr. Forward Deployed Engineer (FDE) - Manufacturing",
+   "location": "New York City, New York",
+   "region": "abroad",
+   "category": "fde",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8341313002",
+   "posted": "2026-12-21T03:47:07-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 32,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8657478002",
@@ -11101,7 +11104,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8979814002",
@@ -11116,7 +11119,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-16T13:41:42+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8782216002",
@@ -11131,22 +11134,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
-  },
-  {
-   "id": "greenhouse:databricks:8823788002",
-   "company": "Databricks",
-   "title": "Sr. Forward Deployed Engineer - Public Sector",
-   "location": "Alabama; Berkeley, California; Connecticut; Kansas City, Missouri; Maryland; New Hampshire; New Jersey; North Carolina; Remote - California; Remote - Colorado; Remote - Illinois; Remote - Massachusetts; Remote - Missouri; Remote - New York; Remote - Pennsylvania; Remote - Virginia; Remote - Washington; Remote - Washington D.C.; Rhode Island; San Diego, California; South Carolina",
-   "region": "abroad",
-   "category": "fde",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823788002",
-   "posted": "2026-12-21T04:17:05-05:00",
-   "source": "greenhouse",
-   "curated": false,
-   "score": 32,
-   "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8657468002",
@@ -11161,7 +11149,22 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
+  },
+  {
+   "id": "greenhouse:databricks:8823788002",
+   "company": "Databricks",
+   "title": "Sr. Forward Deployed Engineer - Public Sector",
+   "location": "Alabama; Berkeley, California; Connecticut; Kansas City, Missouri; Maryland; New Hampshire; New Jersey; North Carolina; Remote - California; Remote - Colorado; Remote - Illinois; Remote - Massachusetts; Remote - Missouri; Remote - New York; Remote - Pennsylvania; Remote - Virginia; Remote - Washington; Remote - Washington D.C.; Rhode Island; San Diego, California; South Carolina",
+   "region": "abroad",
+   "category": "fde",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823788002",
+   "posted": "2026-12-21T04:17:05-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 32,
+   "first_seen": "2026-12-14T17:54:09+00:00",
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:databricks:8857994002",
@@ -11176,7 +11179,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-17T19:28:34+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:datadog:8346224",
@@ -11191,7 +11194,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:elastic:8247144",
@@ -11206,7 +11209,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:fivetran:8221933003",
@@ -11221,7 +11224,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:notion:e9bf7ffa-9cf2-4360-a2e4-e9fa66859927",
@@ -11236,7 +11239,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:okta:8384001",
@@ -11251,7 +11254,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:3ae2f8d2-b687-493e-a963-e175fdbd17b9",
@@ -11266,7 +11269,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:df514733-46ad-4777-be67-44667bc9fd45",
@@ -11281,7 +11284,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:a23a49a6-0c20-4cb3-8ffd-4881f5914474",
@@ -11296,7 +11299,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:7bdd4df4-b53d-4442-a116-69be7d9d4b1f",
@@ -11311,7 +11314,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:bc80a3ae-1e69-4a8d-8366-77fcdd56ff61",
@@ -11326,7 +11329,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "ashby:openai:795dbbc9-998d-4c9e-885a-5598553a186c",
@@ -11341,7 +11344,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-16T13:41:42+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:pinterest:8402429",
@@ -11356,7 +11359,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-18T04:03:02+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:samsara:7992889",
@@ -11371,7 +11374,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:samsara:7922530",
@@ -11386,7 +11389,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-18T06:46:20+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4713597005",
@@ -11401,7 +11404,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4694863005",
@@ -11416,7 +11419,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4673310005",
@@ -11431,7 +11434,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   },
   {
    "id": "greenhouse:scale-ai:4751635005",
@@ -11446,7 +11449,7 @@
    "curated": false,
    "score": 32,
    "first_seen": "2026-12-14T17:54:09+00:00",
-   "last_seen": "2026-12-22T02:19:41+00:00"
+   "last_seen": "2026-12-22T09:24:20+00:00"
   }
  ]
 }
