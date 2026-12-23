@@ -30,6 +30,15 @@ class T(unittest.TestCase):
         self.assertEqual(F.region_of("Pune, on-site"), "india")
         self.assertEqual(F.region_of("London, UK"), "abroad")
         self.assertEqual(F.region_of(""), "unknown")
+        self.assertEqual(F.region_of("Indiana; Remote - Texas"), "abroad")
+
+    def test_pay_of(self):
+        self.assertEqual(F.pay_of("Pay: ₹20,00,000 - ₹28,00,000 a year."), "₹20,00,000 - ₹28,00,000")
+        self.assertEqual(F.pay_of("CTC 18-25 LPA plus bonus"), "18-25 LPA")
+        self.assertEqual(F.pay_of("INR 20 to 30 lakhs per annum"), "INR 20 to 30 lakhs")
+        self.assertEqual(F.pay_of("Raised ₹500 crore. Insurance of ₹5,00,000. 3-5 years needed."), "")
+        self.assertEqual(F.pay_of("$120,000 - $180,000"), "")
+        self.assertEqual(F.pay_of(None), "")
     def test_parsers(self):
         gh = F.parse_greenhouse({"jobs": [{"id": 1, "title": "AI Engineer", "location": {"name": "Bengaluru"}, "absolute_url": "https://x/1", "updated_at": "2026-12-01T00:00:00Z"}]})
         self.assertEqual(gh[0]["location"], "Bengaluru")
