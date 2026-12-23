@@ -15,6 +15,7 @@
 <th data-k="company"><button type="button">Company<span class="arr" aria-hidden="true"></span></button></th>
 <th data-k="title"><button type="button">Role<span class="arr" aria-hidden="true"></span></button></th>
 <th data-k="location"><button type="button">Location<span class="arr" aria-hidden="true"></span></button></th>
+<th class="plain" scope="col">Salary</th>
 <th data-k="first_seen"><button type="button">Age<span class="arr" aria-hidden="true"></span></button></th>
 <th class="plain">Status</th></tr></thead><tbody id="rows"></tbody></table></div>
 <nav class="pager" id="pagerBot" aria-label="Pages of roles (bottom)"></nav>
@@ -22,13 +23,14 @@
 <p class="mute st">For companies that don't publish a job feed. Each link opens the site's own search, limited to the last 24 hours where the site supports it.</p>
 <div id="links"></div></details>
 <details><summary>Feed sources and status</summary><div id="src" class="st"></div></details>
-<p class="note">Fit score = category (AI engineer highest), location (India highest), seniority and company tier. It's a sorting aid, not a verdict. <b>Forward Deployed Engineer</b> roles are customer-facing, so check the day-to-day before applying. Your statuses (Saved / Applied / Skip / Stale) are stored in this browser; with <b>Sheet sync</b> on they are also copied to your own Google Sheet. Mark a role <b>Stale</b> when the posting has gone or the link is dead; it is hidden by default.</p>
+<p class="note">This tracker covers roles in India, plus remote roles that name no country. <b>Salary</b> shows the pay range when the posting states one in rupees; most do not. The links search AmbitionBox, Glassdoor and Levels.fyi for that company and role; their figures are self-reported by employees. Fit score = category (AI engineer highest), location (India highest), seniority and company tier. It's a sorting aid, not a verdict. <b>Forward Deployed Engineer</b> roles are customer-facing, so check the day-to-day before applying. Your statuses (Saved / Applied / Skip / Stale) are stored in this browser; with <b>Sheet sync</b> on they are also copied to your own Google Sheet. Mark a role <b>Stale</b> when the posting has gone or the link is dead; it is hidden by default.</p>
 <dialog id="mdlg" aria-labelledby="mt"><form method="dialog" id="mform"><h3 id="mt">Add a role</h3>
 <p class="st mute">For a role you found elsewhere (LinkedIn, a referral, a careers page). It is kept in this browser, shows in the table whatever the filters, and can be used in the Resume builder if you paste the description.</p>
 <div class="fields"><div><label for="mco">Company *</label><input type="text" id="mco" required maxlength="120"></div>
 <div><label for="mti">Role *</label><input type="text" id="mti" required maxlength="200"></div>
 <div><label for="mlo">Location</label><input type="text" id="mlo" maxlength="120" placeholder="Bengaluru, hybrid"></div>
 <div><label for="mcat">Type</label><select id="mcat"><option value="ai">AI engineer</option><option value="de">Data engineer</option><option value="fde">Forward deployed</option><option value="other">Other</option></select></div>
+<div class="full"><label for="mpay">Salary (optional)</label><input type="text" id="mpay" maxlength="80" placeholder="₹20-28 LPA"></div>
 <div class="full"><label for="mur">Link to the posting</label><input type="text" id="mur" maxlength="500" placeholder="https://"></div>
 <div class="full"><label for="mde">Job description (optional, for the Resume builder)</label><textarea id="mde" rows="5" maxlength="12000"></textarea></div>
 <div class="full"><label for="mno">Note (optional)</label><input type="text" id="mno" maxlength="300" placeholder="Referral from..., closes on..."></div></div>

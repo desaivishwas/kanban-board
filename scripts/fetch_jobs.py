@@ -28,7 +28,7 @@ CAT_RULES = [
 ]
 ROLE_WORDS = re.compile(r"engineer|developer|scientist|architect|swe\b|sde\b", re.I)
 EXCLUDE = re.compile(r"\b(intern|internship|manager|director|head of|vp|vice president|principal|staff|distinguished|recruit\w*|sales|account|marketing|counsel|legal|support|trainee|apprentice)\b", re.I)
-INDIA = re.compile(r"india|bengaluru|bangalore|hyderabad|pune|mumbai|gurgaon|gurugram|noida|delhi|chennai|kolkata|ahmedabad|kochi", re.I)
+INDIA = re.compile(r"\bindia\b|bengaluru|bangalore|hyderabad|pune|mumbai|gurgaon|gurugram|noida|delhi|chennai|kolkata|ahmedabad|kochi", re.I)
 
 
 def classify(title):
@@ -162,6 +162,17 @@ ATS = {
 }
 
 
+PAY_RANGE = re.compile(
+    r"(?:₹|\bINR\b|\bRs\b\.?)\s*\d[\d,.]*\s*(?:lakhs?|lacs?|LPA|L|crores?|cr)?\s*(?:-|–|—|to)\s*(?:₹|INR\b|Rs\b\.?)?\s*\d[\d,.]*\d?(?:\s*(?:lakhs?|lacs?|LPA|L|crores?|cr)\b)?"
+    r"|\b\d+(?:\.\d+)?\s*(?:-|–|—|to)\s*\d+(?:\.\d+)?\s*LPA\b", re.I)
+
+
+def pay_of(text):
+    """The rupee pay range a posting states, as written, or ''. Only ranges count, so lone figures (funding, insurance) are ignored."""
+    m = PAY_RANGE.search(text or "")
+    return re.sub(r"\s+", " ", m.group(0)).strip(" .,") if m else ""
+
+
 def build(raw, company, ats, tier, now):
     """Filter raw postings to target roles and attach category, region and fit score."""
     jobs = []
@@ -172,6 +183,9 @@ def build(raw, company, ats, tier, now):
         j = {"id": f"{ats}:{company}:{r['id']}".lower().replace(" ", "-"), "company": company, "title": r["title"],
              "location": r["location"], "region": region_of(r["location"]), "category": cat, "url": r["url"],
              "posted": r["posted"], "source": ats, "curated": False, "_desc": (r.get("desc") or "")[:JD_MAX]}
+        pay = pay_of(r.get("desc"))
+        if pay:
+            j["pay"] = pay
         j["score"] = score(j, tier)
         jobs.append(j)
     return jobs
