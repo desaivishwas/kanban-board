@@ -8,7 +8,7 @@ var makers={},timers={},dirty={},stateEl=null,busy=0;
 function cfg(){try{var c=JSON.parse(localStorage.getItem(KEY));return c&&URL_RE.test(c.url||'')&&c.token?c:null}catch(e){return null}}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function hhmm(){var d=new Date();return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')}
-function show(text,cls){if(stateEl){stateEl.textContent=text;stateEl.className='sync-state';stateEl.dataset.s=cls||'';stateEl.setAttribute('role','status')}}
+function show(text,cls){if(stateEl){stateEl.textContent=text;stateEl.className='sync-state';stateEl.dataset.s=cls||'';Shell.syncState(text,cls||'')}}
 function idle(){show(cfg()?'Sheet sync on':'Sheet sync off',cfg()?'ok':'')}
 function post(c,body){
   var o={method:'POST',body:JSON.stringify(body),headers:{'Content-Type':'text/plain;charset=utf-8'},redirect:'follow'};
@@ -54,11 +54,11 @@ function dialog(){
      .then(function(j){if(j&&j.ok){msg.textContent='Connected.';msg.className='st'}else{msg.textContent='The script answered, but the token was rejected.';msg.className='st err'}})
      .catch(function(){msg.textContent='Could not confirm. Check the URL and that the web app is deployed to "Anyone".';msg.className='st err'})};
   return d}
-function mount(bar){
-  stateEl=el('span','sync-state');var b=el('button','ghost','Sheet sync');b.type='button';var d=null;
-  b.onclick=function(){if(d)d.remove();d=dialog();d.showModal()};
-  var s=el('button','ghost','Sync now');s.type='button';s.onclick=syncNow;
-  bar.insertBefore(stateEl,bar.firstChild);bar.appendChild(b);bar.appendChild(s);idle();
+function mount(){
+  stateEl=Shell.add('sheet',el('span','sync-state'));var d=null;
+  Shell.item('sheet',{label:'Sync now',icon:'sync',stay:true,act:function(){if(cfg())syncNow();else show('Set up sync first','')}});
+  Shell.item('sheet',{label:'Sync settings',icon:'sheet',act:function(){if(d)d.remove();d=dialog();d.showModal()}});
+  idle();
   window.addEventListener('beforeunload',function(){Object.keys(makers).forEach(function(t){if(timers[t]){clearTimeout(timers[t]);timers[t]=0;var c=cfg();
     if(c&&navigator.sendBeacon)try{navigator.sendBeacon(c.url,new Blob([JSON.stringify({token:c.token,type:t,payload:makers[t]()})],{type:'text/plain'}))}catch(e){}}})})}
 window.Sync={register:function(type,fn){makers[type]=fn},changed:changed,mount:mount,syncNow:syncNow};

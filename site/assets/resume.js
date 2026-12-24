@@ -120,5 +120,5 @@ function saveApi(){api={key:$('akey').value.trim(),model:$('amodel').value.trim(
 ['akey','amodel','aon'].forEach(function(i){$(i).onchange=saveApi});
 
 paintBase();paintPreview();run();
-if(window.Theme)Theme.mount(document.querySelector('.bar'));
+if(window.Theme)Theme.mount();
 })();

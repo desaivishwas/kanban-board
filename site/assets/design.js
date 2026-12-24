@@ -108,7 +108,7 @@ function table(A){var rows=$('rows');rows.innerHTML='';var q=$('q').value.trim()
   $('count').textContent=list.length+' topics'+(view==='plan'?' in the 12-week plan':'');
   if(!list.length){var tr2=el('tr','empty-row'),td2=el('td',null,'No topics match these filters.');td2.colSpan=7;tr2.appendChild(td2);rows.appendChild(tr2)}}
 
-function render(){var A=attemptsBy();var S=stats(A);week(A,S);queue(A);bars(A);table(A)}
+function render(){var A=attemptsBy();var S=stats(A);week(A,S);queue(A);bars(A);table(A);Shell.labelCells()}
 
 // ---------- dialog ----------
 var dlg=$('dlg'),editing=null;
@@ -152,18 +152,15 @@ $('tlog').onclick=function(){openDlg()};
 function syncView(){document.querySelectorAll('#view button').forEach(function(x){x.classList.toggle('on',x.dataset.v===view)});$('fst').disabled=view==='log'}
 document.querySelectorAll('#view button').forEach(function(b){b.onclick=function(){view=b.dataset.v;syncView();render()}});
 ['ftrk','fst'].forEach(function(id){$(id).onchange=render});$('q').oninput=render;
-var bar0=document.querySelector('.bar');
-var exp=el('button','ghost','Export');exp.type='button';exp.title='Download your log as a backup';bar0.appendChild(exp);
-var imp=el('button','ghost','Import');imp.type='button';imp.title='Load a backup file (replaces the log in this browser)';bar0.appendChild(imp);
-exp.onclick=function(){var a=el('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(st,null,1)],{type:'application/json'}));a.download='design-log-'+today()+'.json';document.body.appendChild(a);a.click();a.remove()};
-imp.onclick=function(){$('file').click()};
+Shell.item('backup',{label:'Export',hint:'Download your log as a backup',icon:'download',act:function(){var a=el('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(st,null,1)],{type:'application/json'}));a.download='design-log-'+today()+'.json';document.body.appendChild(a);a.click();a.remove()}});
+Shell.item('backup',{label:'Import',hint:'Replace the log in this browser',icon:'upload',act:function(){$('file').click()}});
 $('file').onchange=function(){var f=this.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var d=JSON.parse(r.result);if(!d||!Array.isArray(d.log))throw 0;
   var ok=d.log.filter(function(e){return e&&typeof e.date==='string'&&/^\d{4}-\d\d-\d\d$/.test(e.date)&&RES[e.res]&&KIND[e.kind]&&e.min>0});
   if(!confirm('Replace your log in this browser with '+ok.length+' entries from the file?'))return;
   st={v:1,log:ok.map(function(e){var known=e.tid&&byId[e.tid];return {id:String(e.id||uid()),date:e.date,kind:e.kind,min:Math.min(300,Math.round(+e.min)),res:e.res,note:String(e.note||'').slice(0,300),url:safeUrl(e.url),
     tid:known?e.tid:undefined,title:known?undefined:String(e.title||'Untitled').slice(0,160),track:known?undefined:(TRACKS.indexOf(e.track)>-1?e.track:'Classic designs')}})};save();render()}
   catch(x){alert('That file is not a system design log backup.')}};r.readAsText(f);this.value=''};
-if(window.Sync)Sync.mount(bar0);if(window.Theme)Theme.mount(bar0);
+if(window.Sync)Sync.mount();if(window.Theme)Theme.mount();
 
 // ---------- load ----------
 fetch('data/design-topics.json').then(function(r){return r.json()}).then(function(d){

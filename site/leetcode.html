@@ -1,11 +1,8 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LeetCode practice</title><link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml"><link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#3750d6"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Career"><meta name="apple-mobile-web-app-status-bar-style" content="default"><script src="assets/theme.js"></script><link rel="stylesheet" href="assets/app.css"></head><body>
 <a class="skip-link" href="#tbl">Skip to the problem list</a>
-<header class="top"><div class="brand"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="17" y="4" width="4" height="13" rx="1.5"/></svg></span>Career board</div>
-<nav class="tabs" aria-label="Pages"><a href="index.html">Kanban</a><a href="jobs.html">Job tracker</a><a href="resume.html">Resume builder</a><a class="on" href="leetcode.html" aria-current="page">LeetCode</a><a href="design.html">System design</a></nav>
-<div class="bar"></div></header>
-<div class="page-head"><div><h2>LeetCode practice</h2></div>
-<div class="stats" id="stats" aria-live="polite"></div><button type="button" class="primary" id="logBtn">+ Log a problem</button></div>
+<header class="top" data-page="leetcode" data-title="LeetCode"></header><script src="assets/shell.js"></script>
+<div class="page-head"><div class="stats" id="stats" aria-live="polite"></div><button type="button" class="primary" id="logBtn">+ Log a problem</button></div>
 <details class="lc-sec"><summary>This week, timer and readiness</summary><div class="lc-top">
 <section class="rc-card" aria-labelledby="h-wk"><h3 id="h-wk">This week</h3><div id="wk"></div></section>
 <section class="rc-card" aria-labelledby="h-tm"><h3 id="h-tm">Timer</h3>
@@ -25,7 +22,7 @@
 </div>
 <div class="count-line" id="count" aria-live="polite"></div>
 <div class="tablewrap" id="tbl" tabindex="-1"><table><thead id="thead"></thead><tbody id="rows"></tbody></table></div>
-<details class="lc-sec"><summary>About this page</summary><p class="st mute">Problem links open LeetCode; the 7 that need LeetCode Premium open the free NeetCode page instead. The Solution column has NeetCode's YouTube walkthrough and a link to the same problem on neetcode.io. <b>Core list</b> = the Blind 75 problems in NeetCode 150 that aren't Hard, plus the medium heap and advanced-graph problems. It's about the number of timed slots the 12-week plan has, so do these first and treat the rest as extra. Math and bit manipulation are left out of the weekly topics on purpose. Your log is saved in this browser only; with <b>Sheet sync</b> on it is also copied to your own Google Sheet. Use <b>Export</b> to back it up. Problem list: <a href="https://github.com/neetcode-gh/leetcode">neetcode-gh/leetcode</a> (MIT).</p></details>
+<details class="lc-sec"><summary>About this page</summary><p class="st mute">Problem links open LeetCode; the 7 that need LeetCode Premium open the free NeetCode page instead. The Solution column has NeetCode's YouTube walkthrough and a link to the same problem on neetcode.io. <b>Core list</b> = the Blind 75 problems in NeetCode 150 that aren't Hard, plus the medium heap and advanced-graph problems. It's about the number of timed slots the 12-week plan has, so do these first and treat the rest as extra. Math and bit manipulation are left out of the weekly topics on purpose. Your log is saved in this browser only; with <b>Sheet sync</b> on it is also copied to your own Google Sheet. Use <b>Export</b> in the Options menu to back it up. Problem list: <a href="https://github.com/neetcode-gh/leetcode">neetcode-gh/leetcode</a> (MIT).</p></details>
 <dialog id="dlg" aria-labelledby="dt"><form method="dialog" id="form"><h3 id="dt">Log a problem</h3>
 <label for="fprob">Problem *</label><input type="text" id="fprob" list="plist" required maxlength="160" autocomplete="off" placeholder="Start typing a NeetCode 150 title, or any problem name">
 <datalist id="plist"></datalist>
