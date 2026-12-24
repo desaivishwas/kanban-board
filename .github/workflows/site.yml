@@ -46,6 +46,10 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/data/jobs.json site/data/jds.json
           git diff --cached --quiet || (git commit -m "Refresh job feed" && git push)
+      - name: Version the asset links
+        # Browsers keep app.css and the scripts for 10 minutes, so right after a deploy a new page could run with an old
+        # stylesheet. A new address per deploy makes the page and its assets change together. Not committed.
+        run: sed -i -E 's#(href|src)="(assets/[^"?]+\.(css|js))"#\1="\2?v='"${GITHUB_SHA::8}"'"#g' site/*.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

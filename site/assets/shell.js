@@ -1,6 +1,6 @@
 (function(){
 'use strict';
-// The header every page shares: a menu button that opens the page list, the page title, and one Options menu.
+// The header every page shares: a menu button that opens the page list, the page title, and one Options dialog.
 // Loaded right after <header class="top" data-page="…" data-title="…">, so the header is there before the first paint.
 // Pages add their own actions with Shell.item(); to add a page to the site, add a line to PAGES.
 function svg(p){return '<svg viewBox="0 0 24 24" aria-hidden="true">'+p+'</svg>'}
@@ -36,9 +36,9 @@ var head=document.querySelector('header.top'),page=head.dataset.page;
 var menuBtn=button('icon ghost','menu','Open the page menu');menuBtn.setAttribute('aria-haspopup','dialog');
 var logo=el('span','logo');logo.innerHTML=svg(IC.board);
 var wrap=el('div','pop-wrap'),optBtn=button('ghost opt-btn','options'),optLabel=el('span','opt-label','Options'),dot=el('span','sync-dot');
-var panel=el('div','pop opt-panel');panel.id='options';dot.hidden=true;optBtn.appendChild(optLabel);optBtn.appendChild(dot);
+dot.hidden=true;optBtn.appendChild(optLabel);optBtn.appendChild(dot);
 var live=el('span','sr');live.setAttribute('role','status');
-[optBtn,panel,live].forEach(function(x){wrap.appendChild(x)});
+[optBtn,live].forEach(function(x){wrap.appendChild(x)});
 [menuBtn,el('h1','',head.dataset.title),wrap].forEach(function(x){head.appendChild(x)});
 
 // ---- page list
@@ -53,20 +53,25 @@ drawer.appendChild(nav);document.body.appendChild(drawer);
 menuBtn.onclick=function(){drawer.showModal()};closeBtn.onclick=function(){drawer.close()};
 drawer.onclick=function(e){if(e.target===drawer)drawer.close()}; // the backdrop
 
-// ---- options menu
-var groups={},pop=popover(optBtn,panel);
-SECTIONS.forEach(function(s){var g=el('section');g.hidden=true;g.setAttribute('aria-label',s[1]);g.appendChild(el('h2','',s[1]));panel.appendChild(g);groups[s[0]]=g});
-function add(section,node){groups[section].hidden=false;groups[section].appendChild(node);return node}
-// o: label, icon, hint, danger, act, stay (leave the menu open after a click)
+// ---- options dialog
+var panel=el('dialog','opt-dlg'),oh=el('div','dlg-head'),ot=el('h2','','Options'),optClose=button('icon ghost','close','Close options'),groups={};
+panel.id='options';ot.id='optTitle';panel.setAttribute('aria-labelledby','optTitle');oh.appendChild(ot);oh.appendChild(optClose);panel.appendChild(oh);
+SECTIONS.forEach(function(s){var g=el('section'),list=el('div','opt-group'),h;g.hidden=true;g.setAttribute('aria-label',s[1]);h=el('div','opt-h');h.appendChild(el('h3','',s[1]));g.appendChild(h);g.appendChild(list);panel.appendChild(g);groups[s[0]]=list});
+document.body.appendChild(panel);optBtn.setAttribute('aria-haspopup','dialog');
+optBtn.onclick=function(){panel.showModal()};optClose.onclick=function(){panel.close()};
+panel.onclick=function(e){if(e.target===panel)panel.close()}; // the backdrop: the contents cover the dialog's own box
+// A short status beside a section's heading.
+function note(section,node){groups[section].previousSibling.appendChild(node);return node}
+// o: label, icon, hint, danger, act, stay (leave the dialog open after a click)
 function item(section,o){
   var b=button('opt'+(o.danger?' danger':''),o.icon),t=el('span'),l=el('span','',o.label);t.appendChild(l);if(o.hint)t.appendChild(el('small','',o.hint));b.appendChild(t);
-  b.onclick=function(){if(!o.stay){pop.close();optBtn.focus()}o.act()};
+  b.onclick=function(){if(!o.stay)panel.close();o.act()};
   b.relabel=function(label,icon){l.textContent=label;b.querySelector('svg').innerHTML=IC[icon]};
-  return add(section,b)}
+  groups[section].parentNode.hidden=false;groups[section].appendChild(b);return b}
 // The sync state shows as a dot on the Options button; a failure also changes the button's words, so it is not missed.
 function syncState(text,cls){var bad=cls==='err';dot.hidden=!cls;dot.dataset.s=cls;optLabel.textContent=bad?'Sync failed':'Options';optBtn.classList.toggle('bad',bad);optBtn.title=cls?text:'';live.textContent=bad?text:''}
 // On a phone each table row becomes a card with no header row, so every cell carries its column name for the CSS to show.
 function labelCells(){var h=[].map.call(document.querySelectorAll('#thead th'),function(x){return x.textContent});
   document.querySelectorAll('#rows tr:not(.empty-row)').forEach(function(r){[].forEach.call(r.children,function(c,i){c.dataset.l=h[i]||''})})}
-window.Shell={labelCells:labelCells,item:item,add:add,popover:popover,syncState:syncState};
+window.Shell={labelCells:labelCells,item:item,note:note,popover:popover,syncState:syncState};
 })();
