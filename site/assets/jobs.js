@@ -52,13 +52,21 @@ function links(){
     g.appendChild(w);box.appendChild(g)});
   var g=el('div','linkgroup');g.appendChild(el('h4','','Other'));var w=el('div','links');var a=el('a','','GCC job board (iworkatgcc.com)');a.href='https://iworkatgcc.com';a.target='_blank';a.rel='noopener noreferrer';w.appendChild(a);g.appendChild(w);box.appendChild(g)}
 // ---- filters
-function chips(host,list,key,label){var w=el('span','seg');w.setAttribute('role','group');w.setAttribute('aria-label',label);list.forEach(function(x){var b=el('button',f[key]===x[0]?'on':'',x[1]);b.type='button';b.setAttribute('aria-pressed',f[key]===x[0]);b.onclick=function(){f[key]=x[0];draw()};w.appendChild(b)});host.appendChild(w)}
-function toggle(host,key,label){var b=el('button','chip'+(f[key]?' on':''),label);b.type='button';b.setAttribute('aria-pressed',!!f[key]);b.onclick=function(){f[key]=!f[key];draw()};host.appendChild(b)}
+function chips(host,list,key,label){var w=el('span','seg');w.setAttribute('role','group');w.setAttribute('aria-label',label);
+  function paint(){[].forEach.call(w.children,function(b,i){var on=f[key]===list[i][0];b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)})}
+  list.forEach(function(x){var b=el('button','',x[1]);b.type='button';b.onclick=function(){f[key]=x[0];paint();page=1;rows()};w.appendChild(b)});paint();host.appendChild(w)}
+// The less-used switches sit behind one button, which counts the ones changed from how the page opens.
+var TOGGLES=[['fresh','New in 7 days'],['mine','Added by me only'],['hideSkip','Hide skipped'],['hideStale','Hide stale'],['holdDream','Hold top-choice companies'],['closed','Show closed']];
+var TOGGLE_START={};TOGGLES.forEach(function(t){TOGGLE_START[t[0]]=f[t[0]]});
+function moreFilters(host){
+  var w=el('div','pop-wrap'),b=el('button','','More filters'),n=el('span','num-badge'),p=el('div','pop');b.type='button';p.id='moreFilters';b.appendChild(n);
+  function paint(){var c=TOGGLES.filter(function(t){return f[t[0]]!==TOGGLE_START[t[0]]}).length;n.hidden=!c;n.textContent=c;n.setAttribute('aria-label',c+' changed')}
+  TOGGLES.forEach(function(t){var l=el('label','check'),i=el('input');i.type='checkbox';i.checked=f[t[0]];i.onchange=function(){f[t[0]]=i.checked;paint();page=1;rows()};l.appendChild(i);l.appendChild(el('span','',t[1]));p.appendChild(l)});
+  paint();w.appendChild(b);w.appendChild(p);host.appendChild(w);Shell.popover(b,p)}
 function filters(){var h=$('filters');h.innerHTML='';chips(h,CATS,'cat','Role type');chips(h,REGIONS,'region','Region');
-  var cs=el('select','citysel');cs.setAttribute('aria-label','City');CITIES.forEach(function(c){var o=el('option','',c[1]);o.value=c[0];cs.appendChild(o)});cs.value=f.city;cs.onchange=function(){f.city=cs.value;page=1;rows()};h.appendChild(cs);
-  toggle(h,'fresh','New in 7 days');toggle(h,'hideSkip','Hide skipped');toggle(h,'hideStale','Hide stale');toggle(h,'closed','Show closed');toggle(h,'holdDream','Hold top-choice companies');toggle(h,'mine','Added by me only');
-  var q=el('input');q.type='search';q.placeholder='Search company or role';q.setAttribute('aria-label','Search company or role');q.value=f.q;q.oninput=function(){f.q=q.value;page=1;rows()};h.appendChild(q);
-  if(f.q&&document.activeElement===document.body)q.focus()}
+  var cs=el('select');cs.setAttribute('aria-label','City');CITIES.forEach(function(c){var o=el('option','',c[1]);o.value=c[0];cs.appendChild(o)});cs.value=f.city;cs.onchange=function(){f.city=cs.value;page=1;rows()};h.appendChild(cs);
+  moreFilters(h);
+  var q=el('input');q.type='search';q.placeholder='Search company or role';q.setAttribute('aria-label','Search company or role');q.value=f.q;q.oninput=function(){f.q=q.value;page=1;rows()};h.appendChild(q)}
 function pass(j){
   if(!inScope(j))return false;
   if(f.mine&&!j.manual)return false;
@@ -97,7 +105,7 @@ function rows(){
     var m=el('td','status'),s=el('select','stsel');s.setAttribute('aria-label','Status for '+j.company+', '+j.title);STATUSES.forEach(function(x){var o=el('option','',x||'–');o.value=x;s.appendChild(o)});s.value=st[j.id]||'';s.dataset.v=s.value;
     s.onchange=function(){if(s.value)st[j.id]=s.value;else delete st[j.id];save();rows()};m.appendChild(s);tr.appendChild(m);
     body.appendChild(tr)});
-  if(!list.length){var tr=el('tr','empty-row'),td=el('td','','No roles match these filters. Try "India + remote", or untick Hide skipped / Hide stale.');td.colSpan=8;tr.appendChild(td);body.appendChild(tr)}
+  if(!list.length){var tr=el('tr','empty-row'),td=el('td','','No roles match these filters. Try "India + remote", or untick Hide skipped or Hide stale under More filters.');td.colSpan=8;tr.appendChild(td);body.appendChild(tr)}
   $('count').textContent=list.length?('Showing '+(start+1)+'-'+Math.min(start+PAGE,list.length)+' of '+list.length+' matching roles'):'0 roles match';
   pager($('pagerTop'),pages,false);pager($('pagerBot'),pages,true);
   var all=data.jobs.filter(inScope),by=function(x){return all.filter(function(j){return st[j.id]===x}).length},
@@ -116,8 +124,7 @@ function sources(){var h=$('src');h.innerHTML='';
   data.sources.forEach(function(s){var d=el('div',s.status==='ok'?'':(s.status==='error'?'err':'mute'),s.name+' ('+s.ats+'): '+s.status+(s.status==='ok'?', '+s.count+' roles kept':'')+(s.error?' - '+s.error:''));h.appendChild(d)})}
 function draw(){page=1;filters();rows()}
 document.querySelectorAll('th[data-k]').forEach(function(th){th.querySelector('button').onclick=function(){var k=th.dataset.k;if(f.sort===k)f.dir=-f.dir;else{f.sort=k;f.dir=(k==='company'||k==='title'||k==='location')?1:-1}page=1;rows()}});
-var exp=el('button','ghost','Export statuses');exp.type='button';exp.id='exp';exp.title='Download your statuses as a backup';document.querySelector('.bar').appendChild(exp);
-$('exp').onclick=function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(st,null,2)],{type:'application/json'}));a.download='job-statuses.json';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},500)};
+Shell.item('backup',{label:'Export statuses',hint:'Download them as a backup',icon:'download',act:function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(st,null,2)],{type:'application/json'}));a.download='job-statuses.json';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},500)}});
 
 // ---- add / edit a role you found elsewhere (kept in this browser only)
 var dlg=$('mdlg'),mEdit=null;
@@ -140,8 +147,8 @@ $('mform').onsubmit=function(e){e.preventDefault();
   else{manual.unshift(rec);data.jobs.unshift(rec)}
   saveManual();dlg.close();f.mine=false;if(!st[rec.id]){}draw();if(window.Sync)Sync.changed('jobs')};
 links();
-if(window.Sync)Sync.mount(document.querySelector('.bar'));if(window.Theme)Theme.mount(document.querySelector('.bar'));
+if(window.Sync)Sync.mount();if(window.Theme)Theme.mount();
 fetch('data/jobs.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){data=j;data.jobs=manual.concat(data.jobs||[]);
-  $('gen').textContent=j.generated_at?'Feed updated '+j.generated_at.slice(0,16).replace('T',' ')+' UTC. Fit score is a sorting aid, not a verdict.':'';draw();sources()})
+  $('gen').textContent=j.generated_at?'Feed updated '+j.generated_at.slice(0,16).replace('T',' ')+' UTC':'';draw();sources()})
  .catch(function(e){$('gen').textContent='Could not load data/jobs.json ('+e.message+'). If you opened the file directly, serve the folder (python3 -m http.server).';draw()});
 })();
