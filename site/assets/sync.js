@@ -55,7 +55,7 @@ function dialog(){
      .catch(function(){msg.textContent='Could not confirm. Check the URL and that the web app is deployed to "Anyone".';msg.className='st err'})};
   return d}
 function mount(){
-  stateEl=Shell.add('sheet',el('span','sync-state'));var d=null;
+  stateEl=Shell.note('sheet',el('span','sync-state'));var d=null;
   Shell.item('sheet',{label:'Sync now',icon:'sync',stay:true,act:function(){if(cfg())syncNow();else show('Set up sync first','')}});
   Shell.item('sheet',{label:'Sync settings',icon:'sheet',act:function(){if(d)d.remove();d=dialog();d.showModal()}});
   idle();
